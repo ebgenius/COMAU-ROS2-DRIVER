@@ -20,7 +20,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/bridge.stl" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/bridge.glb" />
         </geometry>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <xacro:c_d_grey/>
@@ -41,7 +41,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/robot_rail_base.stl" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/robot_rail_base.glb" />
         </geometry>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <xacro:c_d_grey/>
@@ -64,7 +64,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/base_link.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/base_link.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>
@@ -85,7 +85,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link1.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link1.glb" />
         </geometry>
         <xacro:c_white/>
       </visual>
@@ -108,7 +108,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link2.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link2.glb" />
         </geometry>
         <xacro:c_blue/>
       </visual>
@@ -131,7 +131,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link3.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link3.glb" />
         </geometry>
          <xacro:c_white/>
       </visual>
@@ -154,7 +154,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link4.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link4.glb" />
         </geometry>
         <xacro:c_blue/>
       </visual>
@@ -177,7 +177,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link5.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link5.glb" />
         </geometry>
         <xacro:c_white/>
       </visual>
@@ -200,7 +200,7 @@
       <visual>
         <xacro:c_d_grey/>
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link6.STL" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/Link6.glb" />
         </geometry>
         <material name="">
           <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -224,7 +224,7 @@
       <visual>
         <xacro:c_d_grey/>
         <geometry>
-          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.stl" />
+          <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.glb" />
         </geometry>
         <material name="">
           <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />

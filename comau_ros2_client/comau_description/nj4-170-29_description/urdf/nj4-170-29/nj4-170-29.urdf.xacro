@@ -29,7 +29,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/base_link.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/base_link.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>
@@ -49,7 +49,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link1.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link1.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -69,7 +69,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link2.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link2.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -89,7 +89,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link3.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link3.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -117,7 +117,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link4.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link4.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -137,7 +137,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link5.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link5.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>
@@ -157,7 +157,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link6.STL" />
+          <mesh filename="package://nj4-170-29_description/meshes/nj4-170-aura/link6.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>

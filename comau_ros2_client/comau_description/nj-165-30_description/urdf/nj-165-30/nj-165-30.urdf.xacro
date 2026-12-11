@@ -42,7 +42,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/base_link.STL" />
+          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/base_link.glb" />
         </geometry>
       <material
         name="">
@@ -81,7 +81,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_1.STL" />
+          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_1.glb" />
         </geometry>
       <material
         name="">
@@ -137,7 +137,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_2.STL" />
+          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_2.glb" />
         </geometry>
       <material
         name="">
@@ -192,7 +192,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_3.STL" />
+          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_3.glb" />
         </geometry>
       <material
         name="">
@@ -249,7 +249,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_4.STL" />
+          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_4.glb" />
         </geometry>
       <material
         name="">
@@ -306,7 +306,7 @@
         rpy="0 0 0" />
         <geometry>
         <mesh
-          filename="package://nj-165-30_description/meshes/nj-165-30/link_5.STL" />
+          filename="package://nj-165-30_description/meshes/nj-165-30/link_5.glb" />
       </geometry>
       <material
         name="">
@@ -362,7 +362,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_6.STL" />
+          <mesh filename="package://nj-165-30_description/meshes/nj-165-30/link_6.glb" />
         </geometry>
       <material
         name="">

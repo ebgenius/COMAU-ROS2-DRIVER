@@ -32,7 +32,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-0-80_description/meshes/racer5-0-80/base_link.STL" />
+          <mesh filename="package://racer5-0-80_description/meshes/racer5-0-80/base_link.glb" />
       </geometry>
       <material
         name="">
@@ -70,7 +70,7 @@
         xyz="0 0 0"
         rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://racer5-0-80_description/meshes/racer5-0-80/Link1.STL" />
+          <mesh filename="package://racer5-0-80_description/meshes/racer5-0-80/Link1.glb" />
         </geometry>
       <material
         name="">
@@ -127,7 +127,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link2.STL" />
+          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link2.glb" />
       </geometry>
       <material
         name="">
@@ -185,7 +185,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link3.STL" />
+          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link3.glb" />
       </geometry>
       <material
         name="">
@@ -243,7 +243,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link4.STL" />
+          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link4.glb" />
       </geometry>
       <material
         name="">
@@ -301,7 +301,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link5.STL" />
+          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link5.glb" />
       </geometry>
       <material
         name="">
@@ -359,7 +359,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link6.STL" />
+          filename="package://racer5-0-80_description/meshes/racer5-0-80/Link6.glb" />
       </geometry>
       <material
         name="">
