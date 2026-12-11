@@ -19,7 +19,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/base_link.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/base_link.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>
@@ -40,7 +40,7 @@
       <visual>
         <xacro:c_grey/>
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/Link1.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/Link1.glb" />
         </geometry>
       </visual>
       <collision>
@@ -67,7 +67,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/Link2.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/Link2.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -95,7 +95,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/Link3.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/Link3.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -124,7 +124,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/Link4.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/Link4.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -153,7 +153,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/Link5.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/Link5.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -181,7 +181,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="package://nj220_description/meshes/nj220/Link6.STL" />
+          <mesh filename="package://nj220_description/meshes/nj220/Link6.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>

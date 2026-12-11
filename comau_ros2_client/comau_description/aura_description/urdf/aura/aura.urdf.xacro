@@ -35,7 +35,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/base_link.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/base_link.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>
@@ -68,7 +68,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/Axis-1.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/Axis-1.glb" />
         </geometry>
         <xacro:c_blue/>
       </visual>
@@ -103,7 +103,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/Axis-2.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/Axis-2.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -136,7 +136,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/Axis-3.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/Axis-3.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -175,7 +175,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />  
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/Axis-4.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/Axis-4.glb" />
         </geometry>
         <xacro:c_grey/>
       </visual>
@@ -208,7 +208,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/Axis-5.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/Axis-5.glb" />
         </geometry>
         <xacro:c_blue/>
       </visual>
@@ -241,7 +241,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://aura_description/meshes/aura/viz/Axis-6.STL" />
+          <mesh filename="package://aura_description/meshes/aura/viz/Axis-6.glb" />
         </geometry>
         <xacro:c_d_grey/>
       </visual>

@@ -23,7 +23,7 @@
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/base_link.STL" />
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/base_link.glb" />
         </geometry>
         <material name="">
           <color rgba="0.79216 0.81961 0.93333 1" />
@@ -72,7 +72,7 @@
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_1.STL" />
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_1.glb" />
         </geometry>
         <material name="">
           <color rgba="0.79216 0.81961 0.93333 1" />
@@ -121,7 +121,7 @@
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_2.STL" />
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_2.glb" />
         </geometry>
         <material name="">
           <color rgba="1 0 0 1"/>
@@ -170,7 +170,7 @@
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_3.STL" />
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_3.glb" />
         </geometry>
         <material name="">
           <color rgba="0.79216 0.81961 0.92941 1" />
@@ -220,7 +220,7 @@
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_4.STL" />
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_4.glb" />
         </geometry>
         <material name="">
           <color rgba="0.79216 0.81961 0.93333 1" />
@@ -269,7 +269,7 @@
           xyz="0 0 0"
           rpy="0 0 0" />
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_5.STL" />
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_5.glb" />
         </geometry>
         <material name="">
           <color rgba="0.79216 0.81961 0.93333 1" />
@@ -319,7 +319,7 @@
           rpy="0 3.1416 1.5708" />
         <geometry>
           <mesh
-            filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_6.STL" />
+            filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/link_6.glb" />
         </geometry>
         <material
           name="">
@@ -369,7 +369,7 @@
       <visual name="visual">
         <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 -1.5708"/>
         <geometry>
-          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/gripper_realsense.STL" scale="0.001 0.001 0.001"/>
+          <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/gripper_realsense.glb" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>

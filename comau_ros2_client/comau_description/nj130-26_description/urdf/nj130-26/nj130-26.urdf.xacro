@@ -25,7 +25,7 @@
             <visual>
                 <origin xyz="0 0 0" rpy="0 0 0" />
                 <geometry>
-                    <mesh filename="package://nj130-26_description/meshes/link0.STL" />
+                    <mesh filename="package://nj130-26_description/meshes/link0.glb" />
                 </geometry>
                 <material name="">
                     <color rgba="1 0 0 1" />
@@ -54,7 +54,7 @@
             <visual>
                 <origin xyz="0 0 0" rpy="0 0 0" />
                 <geometry>
-                <mesh filename="package://nj130-26_description/meshes/link1.STL" />
+                <mesh filename="package://nj130-26_description/meshes/link1.glb" />
                 </geometry>
                 <material name="">
                 <color rgba="1 0 0 1" />
@@ -162,7 +162,7 @@
             <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://nj130-26_description/meshes/link2.STL" />
+                <mesh filename="package://nj130-26_description/meshes/link2.glb" />
             </geometry>
             <material name="">
                 <color rgba="1 0 0 1" />
@@ -198,7 +198,7 @@
             <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://nj130-26_description/meshes/link3.STL" />
+                <mesh filename="package://nj130-26_description/meshes/link3.glb" />
             </geometry>
             <material name="">
                 <color rgba="1 0 0 1" />
@@ -234,7 +234,7 @@
             <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://nj130-26_description/meshes/link4.STL" />
+                <mesh filename="package://nj130-26_description/meshes/link4.glb" />
             </geometry>
             <material name="">
                 <color rgba="1 0 0 1" />
@@ -270,7 +270,7 @@
             <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://nj130-26_description/meshes/link5.STL" />
+                <mesh filename="package://nj130-26_description/meshes/link5.glb" />
             </geometry>
             <material name="">
                 <color rgba="0.250980392156863 0.250980392156863 0.250980392156863 1" />
@@ -306,7 +306,7 @@
             <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://nj130-26_description/meshes/link6.STL" />
+                <mesh filename="package://nj130-26_description/meshes/link6.glb" />
             </geometry>
             <material name="">
                 <color rgba="0.250980392156863 0.250980392156863 0.250980392156863 1" />

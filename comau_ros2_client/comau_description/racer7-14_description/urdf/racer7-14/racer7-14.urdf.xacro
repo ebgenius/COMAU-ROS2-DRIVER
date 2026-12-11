@@ -39,7 +39,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/base_link.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/base_link.glb" />
       </geometry>
       <material
         name="">
@@ -79,7 +79,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/link_1.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/link_1.glb" />
       </geometry>
       <material
         name="">
@@ -137,7 +137,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/link_2.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/link_2.glb" />
       </geometry>
       <material
         name="">
@@ -195,7 +195,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/link_3.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/link_3.glb" />
       </geometry>
       <material
         name="">
@@ -253,7 +253,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/link_4.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/link_4.glb" />
       </geometry>
       <material
         name="">
@@ -311,7 +311,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/link_5.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/link_5.glb" />
       </geometry>
       <material
         name="">
@@ -369,7 +369,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://racer7-14_description/meshes/racer7-14/link_6.STL" />
+          filename="package://racer7-14_description/meshes/racer7-14/link_6.glb" />
       </geometry>
       <material
         name="">

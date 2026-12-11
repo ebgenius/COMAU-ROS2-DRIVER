@@ -34,7 +34,7 @@
 		  rpy="0 0 0"/>
        <geometry>
  	<mesh 
-	  filename="package://edo_description/meshes/visual/base_link.STL"/>
+	  filename="package://edo_description/meshes/visual/base_link.glb"/>
        </geometry>
        <material 
          name="Grey"/>
@@ -71,7 +71,7 @@
 		  rpy="0 0 0"/>
                 <geometry>
                   <mesh 
-		     filename="package://edo_description/meshes/visual/link_1.dae"/>
+		     filename="package://edo_description/meshes/visual/link_1.glb"/>
                 </geometry>
                 <material 
 		  name="Orange"/>
@@ -123,7 +123,7 @@
       rpy="${3.14 /2} ${3.14} ${3.14}"/>
       <geometry>
          <mesh 
-	  filename="package://edo_description/meshes/visual/link_2.dae"/>
+	  filename="package://edo_description/meshes/visual/link_2.glb"/>
                 </geometry>
                 <material 
 		  name="Orange"/>
@@ -177,7 +177,7 @@
         rpy="${3.14/2} 0 0" />
       <geometry>
         <mesh
-          filename="package://edo_description/meshes/visual/link_3.dae"/>
+          filename="package://edo_description/meshes/visual/link_3.glb"/>
       </geometry>
       <material 
         name="Orange"/>
@@ -229,7 +229,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-		    filename="package://edo_description/meshes/visual/link_4.dae"/>
+		    filename="package://edo_description/meshes/visual/link_4.glb"/>
       </geometry>
 	<material 
 	  name="Orange"/>
@@ -281,7 +281,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-		    filename="package://edo_description/meshes/visual/link_5.dae"/>
+		    filename="package://edo_description/meshes/visual/link_5.glb"/>
       </geometry>
       <material 
         name="Orange"/>
@@ -333,7 +333,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://edo_description/meshes/visual/link_6.dae"/>
+          filename="package://edo_description/meshes/visual/link_6.glb"/>
       </geometry>
       <material
                  name="Orange"/>
@@ -386,7 +386,7 @@
         rpy="-1.57 0 -0.785" />
       <geometry>
         <mesh
-          filename="package://edo_description/meshes/visual/edo_gripper.dae"/>
+          filename="package://edo_description/meshes/visual/edo_gripper.glb"/>
       </geometry>
       <material
          name="White"/>
