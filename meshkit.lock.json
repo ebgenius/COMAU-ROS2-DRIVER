@@ -1,0 +1,3507 @@
+{
+  "meshes": {
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.8312652707099915,
+          0.6317200064659119,
+          0.9349343776702881
+        ],
+        "aabb_min": [
+          -0.48221999406814575,
+          -0.7022200226783752,
+          -0.03699999675154686
+        ],
+        "area": 25.498125192478355,
+        "centroid": [
+          0.26835402059520286,
+          -0.0408458412752299,
+          0.3227030256679365
+        ],
+        "digest": "d3c1743c3e8254fe454a6762130cd68a3b70d6fbe4ba4f79154e4935ba557852",
+        "triangles": 249781
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.382039170579195,
+        11.647135442429768,
+        15.417404817995335
+      ],
+      "normals": "smoothed",
+      "sha256": "3ab9ae41bdc6c1f64a4371e906232cc419f9fc5e36df0341e4ec744b595779c7",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-1.STL",
+      "source_sha256": "7da915e866d36afdca538439187a12af9d56bdf98c1870566701e73c68aeff66"
+    },
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.23552128672599792,
+          0.19354000687599182,
+          1.2349883317947388
+        ],
+        "aabb_min": [
+          -0.5634889602661133,
+          -0.3274199962615967,
+          -0.17466290295124054
+        ],
+        "area": 7.445871628406689,
+        "centroid": [
+          -0.1027732223716073,
+          -0.0748582096526992,
+          0.5367606138817047
+        ],
+        "digest": "2693be565e22c1293735c834c5c68b69c1dc6c09cb5f4ec286b138ecaf144741",
+        "triangles": 15695
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.495943759866787,
+        13.846086127361907,
+        20.96584845903936
+      ],
+      "normals": "smoothed",
+      "sha256": "a5e7bf0435a1284fa89ad20c36d434ca04be662ed40c444097984a1751f4fbda",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-2.STL",
+      "source_sha256": "9e6a05f6b70a4448ea553bbc69e86bc55f8e8733d36d3f0eb3eef556dbbda924"
+    },
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.23035624623298645,
+          0.4879952669143677,
+          0.5484052896499634
+        ],
+        "aabb_min": [
+          -0.7167678475379944,
+          -0.5125957131385803,
+          -0.3349721431732178
+        ],
+        "area": 8.986817244984351,
+        "centroid": [
+          -0.17798087660098053,
+          -0.010751233795995668,
+          0.16293159244354927
+        ],
+        "digest": "5444d67b27b535438a1426771e9b472155fbb147465e112b67d660e3647bd7a6",
+        "triangles": 26522
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.4205784870750167,
+        13.280109186611213,
+        21.24227687481104
+      ],
+      "normals": "smoothed",
+      "sha256": "86af9b57406f42342a990139054598e86064e5eb3e16dfb6a60c7fe86e55dae0",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-3.STL",
+      "source_sha256": "c97de4b0036c3cac112e56b06d7422ae23a260e19546f76cb41a2a4c155e2751"
+    },
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.4210222959518433,
+          0.20584508776664734,
+          0.19342195987701416
+        ],
+        "aabb_min": [
+          -4.7683719195390495e-09,
+          -0.20834514498710632,
+          -0.2000364065170288
+        ],
+        "area": 5.734680837996745,
+        "centroid": [
+          0.7129281661875345,
+          -0.00036285530775356426,
+          -0.020922588546044337
+        ],
+        "digest": "a86c2de2b5c7f049ca1cbafae4304fb1ae2fde23e4b57be5c257a93d79a603e1",
+        "triangles": 16998
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.396758417435974,
+        13.62837920650959,
+        19.017453902263238
+      ],
+      "normals": "smoothed",
+      "sha256": "43b1c8c8664a780f20797b16bafc7d3b7e1da9c9b8b1466d9d73753510155f0f",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-4.STL",
+      "source_sha256": "adcb9efc3f309251007c1105df1cef547aa203700b3f736a04bd82d1dba4ad98"
+    },
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.17424997687339783,
+          0.22077371180057526,
+          0.37271595001220703
+        ],
+        "aabb_min": [
+          -0.26673606038093567,
+          -0.22448481619358063,
+          -0.0652165412902832
+        ],
+        "area": 1.8029793547142525,
+        "centroid": [
+          -0.00616146357888475,
+          -0.0015049845312668515,
+          0.15954250842496387
+        ],
+        "digest": "6bd556eb878a03c5e409a8cc05a0e1c60f863a731d5320b1ba14aac3a97691e4",
+        "triangles": 13546
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.515192552235014,
+        14.09663101470805,
+        19.942989114028663
+      ],
+      "normals": "smoothed",
+      "sha256": "ebd16c4310d8ba4a308303d4ff6e3d2195a4a09b3223a630b5f8fea38277c38c",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-5.STL",
+      "source_sha256": "2d4f95fe2259abd8dde5ce1321dc520eae58b2591a8b857d32eb617429ff144f"
+    },
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04199998825788498,
+          0.13198736310005188,
+          0.12500010430812836
+        ],
+        "aabb_min": [
+          5.2452087118126656e-08,
+          -0.125,
+          -0.12499990314245224
+        ],
+        "area": 0.15249032846486865,
+        "centroid": [
+          0.022514079517216207,
+          0.0025003970987475792,
+          0.0024469037334567435
+        ],
+        "digest": "b20a8dd9392bd68067131e193a0a5ed39e183df2165f4259962e82dc8e0c62ae",
+        "triangles": 2158
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.001651139517371073,
+        13.24008720983601,
+        31.88400375266977
+      ],
+      "normals": "smoothed",
+      "sha256": "bd2bbf0c3a916e59a993e3e2a59cfe61c3e68c448f3f36fb6e5202f3c66e3d8d",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/Axis-6.STL",
+      "source_sha256": "1916bb33fc50337a9904c62c913d60fd4bf3d9169c721150f02fb46b3e9b1e51"
+    },
+    "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.7484695315361023,
+          0.5198103189468384,
+          0.508400022983551
+        ],
+        "aabb_min": [
+          -0.6499999761581421,
+          -0.5498102903366089,
+          -5.960464899423812e-10
+        ],
+        "area": 12.149081354340328,
+        "centroid": [
+          0.0006569061037473119,
+          -0.007539884246422233,
+          0.2269885795393213
+        ],
+        "digest": "539018aa7f67f00fcf3f28728e547850edaac534754bccaed09d05a7c1c8e1e4",
+        "triangles": 146001
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.295445075087597,
+        14.136739128733302,
+        18.846760340100847
+      ],
+      "normals": "smoothed",
+      "sha256": "f7a557155d87ca2b9b778775ca4574ac5bda3e9e5fed3a3c82d37ad08744d13a",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/aura_description/meshes/aura/viz/base_link.STL",
+      "source_sha256": "172a8040cc4907b6c1468c4b1a12320c2f8a9b349343b4b4be7f93a2a782d273"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07382700592279434,
+          0.2689621150493622,
+          0.15700000524520874
+        ],
+        "aabb_min": [
+          -0.3974326550960541,
+          -0.2689621150493622,
+          -0.0005000036908313632
+        ],
+        "area": 1.7492128708634918,
+        "centroid": [
+          -0.15917982122285726,
+          -0.0020213231269850447,
+          0.06845879632032785
+        ],
+        "digest": "d60f93029cc7901f5d10be00337dcc06f7bceb42565282ef3da188700606e1ca",
+        "triangles": 99212
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.904095148630089,
+        13.052712093278359,
+        17.472393455743124
+      ],
+      "normals": "smoothed",
+      "sha256": "f3427e9c946533ef4b32d60196e01030bcef7823d52bcbcb9319675f76b05dd9",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/base_link.STL",
+      "source_sha256": "a11f351d09a1407744ab2087cb5dc6d2df9b9a08a2ae1bd6badf27be92a7f3f0"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/edo_gripper.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03546023368835449,
+          1.2703097127086949e-05,
+          0.03500033915042877
+        ],
+        "aabb_min": [
+          -0.035111766308546066,
+          -0.1330711841583252,
+          -0.05750228092074394
+        ],
+        "area": 0.07808536901410407,
+        "centroid": [
+          0.00020979457958089626,
+          -0.04499475411993705,
+          -0.00883876047610389
+        ],
+        "digest": "30befd33961553c1a684005e53484b800775fbe359d4530b6575950339ed492a",
+        "triangles": 4888
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.0161241758080113,
+        14.963803788948841,
+        25.835550879427046
+      ],
+      "normals": "smoothed",
+      "sha256": "62af8037740479c1cafabb76ab2c4e2275bd88117b892403caa72cc875f7b668",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/edo_gripper.dae",
+      "source_sha256": "e5f11d84bb21fca8a537652e3c7579e8d6855a98af4d361789ddf9a84c1748c5"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04616440087556839,
+          0.045242294669151306,
+          0.04616500437259674
+        ],
+        "aabb_min": [
+          -0.04620340093970299,
+          -0.09200000762939453,
+          -0.18610000610351562
+        ],
+        "area": 0.3555574365228439,
+        "centroid": [
+          -0.00012658364893460773,
+          -0.024103118455970712,
+          -0.054366097094553194
+        ],
+        "digest": "1e7072e883477d4ac2b185324d16f0e58a3d94c6f4348d951f586c2c138c1b0c",
+        "triangles": 47410
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.285287948393158,
+        11.662839703763604,
+        18.168306908081785
+      ],
+      "normals": "smoothed",
+      "sha256": "cbfa25a925a0461bd1d84c92333a62b2e57fff2eaf8ceefe7089602ed633eb7b",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/link_1.dae",
+      "source_sha256": "047590587a06d32c5b7adfa717c88b7c11316ca0c5251f4beafe2bb23e63c7cc"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04616440087556839,
+          0.09200002998113632,
+          0.046164996922016144
+        ],
+        "aabb_min": [
+          -0.046203404664993286,
+          -0.0920000970363617,
+          -0.2566649913787842
+        ],
+        "area": 0.5106018426144344,
+        "centroid": [
+          -0.00010602545713232296,
+          0.0012590532672009712,
+          -0.09501974429357354
+        ],
+        "digest": "2d1c2b6741db647f9a58bec124dba26b43a23f9728530d554069ad0c463bd82c",
+        "triangles": 89910
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.013464380479598,
+        11.601911663950142,
+        18.095009839939802
+      ],
+      "normals": "smoothed",
+      "sha256": "57b5b0f46e3e49f245dfc7660901c429e6cb94387f612953f60e9d1edc711901",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/link_2.dae",
+      "source_sha256": "e79926e7ae378b666df02a762006a521767695a78a36cd1d70eb4255784a0fbe"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04616439715027809,
+          0.09200002998113632,
+          0.17510001361370087
+        ],
+        "aabb_min": [
+          -0.046203404664993286,
+          -0.05700000375509262,
+          -0.046164996922016144
+        ],
+        "area": 0.27670816617589067,
+        "centroid": [
+          -7.188836050609835e-05,
+          0.03335623814217218,
+          0.05197483417223528
+        ],
+        "digest": "bbdd738bfdb9515abbcf5c572774206760d4f6435b6e1bc7685dbde5e7f86236",
+        "triangles": 52796
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.9539775013013125,
+        11.588664236431867,
+        17.491294714527633
+      ],
+      "normals": "smoothed",
+      "sha256": "5e4a72f78f33754c33d83f5b407888a82ea1e60ac09df9ca7581ac5f67c5577b",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/link_3.dae",
+      "source_sha256": "77a34a5d7f26be07357d0dbcb8598c609700ae218a7875ca9785aa4370394859"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.038662903010845184,
+          0.03779999911785126,
+          0.03868400305509567
+        ],
+        "aabb_min": [
+          -0.038703396916389465,
+          -0.08000000566244125,
+          -0.1745000034570694
+        ],
+        "area": 0.21034944539751618,
+        "centroid": [
+          -5.128526131210137e-05,
+          -0.025828442868784583,
+          -0.0351962732132514
+        ],
+        "digest": "6fdd53dca5e8bfe77522349c12a0e1b28648ac96b32280b1cd4bb6c8cc4d6b53",
+        "triangles": 37208
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.079042474034221,
+        12.397474067055542,
+        17.634726300105005
+      ],
+      "normals": "smoothed",
+      "sha256": "2fcafa8d26ec812999c5ae79eeea3fdc45ef9fd565a0913d6f5edc1a8954001d",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/link_4.dae",
+      "source_sha256": "ec052572a0bfd9773754435c0bf56d59a508a281b1052d03a536e0198c2660d8"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03866289556026459,
+          0.08000002056360245,
+          0.16660001873970032
+        ],
+        "aabb_min": [
+          -0.03870340436697006,
+          -0.04500000178813934,
+          -0.038683995604515076
+        ],
+        "area": 0.21034944376435571,
+        "centroid": [
+          -5.128676316540313e-05,
+          0.02608216862882992,
+          0.05265460938170645
+        ],
+        "digest": "91f635d0d95849219fe482dd25195d714a263f74534a5faabd66e15c9ccddf0d",
+        "triangles": 37208
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.0774554021457243,
+        12.392684226478943,
+        17.63474662458636
+      ],
+      "normals": "smoothed",
+      "sha256": "8b0d11f738e2ea9ef212af7606d5db5679624f89fcfc320650f3f100270610c0",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/link_5.dae",
+      "source_sha256": "933d1a61671f604929573d5cabe7c0ebd49a522718ab176e6857ae204d04c568"
+    },
+    "comau_ros2_client/comau_description/edo_description/meshes/visual/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.034999996423721313,
+          0.03492504358291626,
+          1.5307373146811187e-08
+        ],
+        "aabb_min": [
+          -0.03492503985762596,
+          -0.03498201072216034,
+          -0.09000000357627869
+        ],
+        "area": 0.02200004242849856,
+        "centroid": [
+          1.1931149072273526e-05,
+          -3.2500267121458136e-07,
+          -0.018266404455956595
+        ],
+        "digest": "28c538d7099e340ffcd6fa238a3a1e1ccab8e210b065ea69960922f2d853b468",
+        "triangles": 3448
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.318802728760284,
+        13.790566593780051,
+        22.49611526766301
+      ],
+      "normals": "smoothed",
+      "sha256": "5527351fe1fb03cf0244c7866b7e995dbd901755ff62733d67e84cfeddd4dfa7",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/edo_description/meshes/visual/link_6.dae",
+      "source_sha256": "313a3c473346de1d378a62673cd7d2571ccff89cfdbfcec2f8141af64ef40da1"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3499999940395355,
+          0.3499999940395355,
+          0.3540000021457672
+        ],
+        "aabb_min": [
+          -0.43143683671951294,
+          -0.3499999940395355,
+          -6.4033581501863095e-18
+        ],
+        "area": 1.8130324708824614,
+        "centroid": [
+          -0.03707712875963873,
+          4.362078150733096e-05,
+          0.135392289435466
+        ],
+        "digest": "88954388361dbb14b6233c22ae109625131be89339a7fd1366639c01d0897ded",
+        "triangles": 6320
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.909857438071729,
+        14.999271406362244,
+        20.910049282010135
+      ],
+      "normals": "smoothed",
+      "sha256": "4722292fdd9418c0fde4cbd83c1da146279c42aa20af211a1fb5f41b8a7e1245",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/base_link.STL",
+      "source_sha256": "d42ebd6b7f22b3f80aabb7524cc237ad3460d8d37862c3392ee14574cfdcd2f4"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6574604511260986,
+          0.7509999871253967,
+          0.6610000133514404
+        ],
+        "aabb_min": [
+          -0.28999999165534973,
+          -0.003999999724328518,
+          -0.6234999895095825
+        ],
+        "area": 4.208703408049168,
+        "centroid": [
+          0.25507610536536407,
+          0.3125637810359279,
+          -0.007652581351780232
+        ],
+        "digest": "1970ed8312b9f6c43d0e4dd95ee83b73513b5d8e8b5b1abbe5ca17ac90b08839",
+        "triangles": 14660
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.3640961833398073,
+        14.39230651074351,
+        19.85512774421747
+      ],
+      "normals": "smoothed",
+      "sha256": "4e4242fee9a59db52369e82fe28e67f962b985a484b45905ab3693738d2dc451",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_1.STL",
+      "source_sha256": "12cf979404ea6617de929c56fba315a2f4fc3cdab88be7b110b07b1ca8708c9e"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.2349883317947388,
+          0.17000000178813934,
+          0.14949999749660492
+        ],
+        "aabb_min": [
+          -0.16795893013477325,
+          -0.16799701750278473,
+          -0.19354000687599182
+        ],
+        "area": 2.4095722768770256,
+        "centroid": [
+          0.5192694711377025,
+          -0.022436257010278158,
+          0.001926042622469073
+        ],
+        "digest": "ab166d13b4fa7c47f0a9a12e3d7f702309468672e44cbfb19c363891ccf4925a",
+        "triangles": 5044
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.575050284906971,
+        14.602206772963283,
+        20.21479310025128
+      ],
+      "normals": "smoothed",
+      "sha256": "8da0c4a84223c5fa3eb7016820b0ecd4154c64619bcdf5a101f173128e90982e",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_2.STL",
+      "source_sha256": "76b3cfca18dd84c54423751d619f492b0b88ce4f30d1aa41bf394d2882d523bf"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.40149998664855957,
+          0.2745000123977661,
+          0.45499998331069946
+        ],
+        "aabb_min": [
+          -0.13699999451637268,
+          -0.33079081773757935,
+          -0.0822182297706604
+        ],
+        "area": 1.849668681263095,
+        "centroid": [
+          0.11979708758459075,
+          -0.02727597375481982,
+          0.19546841616456004
+        ],
+        "digest": "628a27f81fe4625931b5f70efbb88ae8d6f77a8ab15d69d438bd8955b507d9b7",
+        "triangles": 11804
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.9942845141911592,
+        13.848565113416644,
+        19.510566241144986
+      ],
+      "normals": "smoothed",
+      "sha256": "2ae1aa0efa5a457651500ecfe5518629773beeead48f8af68907a4467206781d",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_3.STL",
+      "source_sha256": "e2311d0729ac160f82bc25eae0891989640633600a468b3968abb5c8073026b9"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.15599998831748962,
+          0.00800000037997961,
+          0.17099638283252716
+        ],
+        "aabb_min": [
+          -0.15599998831748962,
+          -1.4420000314712524,
+          -0.15600000321865082
+        ],
+        "area": 1.554682216925768,
+        "centroid": [
+          -0.0002912377672918596,
+          -0.6370207480675871,
+          -0.0061047180720952155
+        ],
+        "digest": "80ea528104d546770b3c2521fded6c885c285a5433a3f091088f5c81ae80a247",
+        "triangles": 7292
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.307584377877278,
+        12.161917528302919,
+        16.251008793953797
+      ],
+      "normals": "smoothed",
+      "sha256": "5dbb83a15ec19cccdf2226e7d3f7379c1f7694cc330fd06f637774212f79bb97",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_4.STL",
+      "source_sha256": "f18624341bc40a8f45a08b841477ee292ed0fdf84b57f1daa86038c4274d41ea"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10818292200565338,
+          0.11092223227024078,
+          0.17499999701976776
+        ],
+        "aabb_min": [
+          -0.21679949760437012,
+          -0.11092223227024078,
+          -0.16289998590946198
+        ],
+        "area": 0.37694712423935334,
+        "centroid": [
+          -0.06901992084845583,
+          0.0002094129762613542,
+          -0.0075176780660410735
+        ],
+        "digest": "8be31090d2ed6b860e2bf6bd66618a097bb41fca3a260699899575cea6ce370b",
+        "triangles": 3644
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.479238215888146,
+        11.835602727438598,
+        15.000941096211408
+      ],
+      "normals": "smoothed",
+      "sha256": "150b045e6cc5b71fb0b5b78d18d7cbb4b63721e615c34b5c9434d07dda489030",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_5.STL",
+      "source_sha256": "63a7911bb9ac206bf9ad8b7180f04d6152cbcdf3f3ba0e57f7b8bd1da74d46a6"
+    },
+    "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          7.301572679807578e-10,
+          0.0949999988079071,
+          0.09466999769210815
+        ],
+        "aabb_min": [
+          -0.03949999809265137,
+          -0.0949999988079071,
+          -0.0949999988079071
+        ],
+        "area": 0.09711260410070459,
+        "centroid": [
+          -0.016831788479148103,
+          -0.0010486989927026914,
+          -0.000449688988262269
+        ],
+        "digest": "8ca1c13b59a6d0ee8a8442b75ec82a725b8baa9c5c0c3c09f288404bda1ba9aa",
+        "triangles": 2092
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.641159296788169,
+        16.41847507011217,
+        31.883788703935572
+      ],
+      "normals": "smoothed",
+      "sha256": "416ec8f76a73a3511113a9ac8b46243142e3b1ddf0f4cf1543ac35c5c8cd0dca",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj-165-30_description/meshes/nj-165-30/link_6.STL",
+      "source_sha256": "f495e3859457cc1f7952cf866e2c161b3038acc19c5219bbc0392a28c9cfca91"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link0.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3499999940395355,
+          0.3499999940395355,
+          0.3540000021457672
+        ],
+        "aabb_min": [
+          -0.43143683671951294,
+          -0.3499999940395355,
+          -4.4183418976878995e-17
+        ],
+        "area": 1.8328259986340356,
+        "centroid": [
+          -0.036966850396463226,
+          0.00023830670180273691,
+          0.13528359883064767
+        ],
+        "digest": "7ea7ecdb5b6e8cc6a0b4a2ac4fa9021e5dd7359a90c912095aa636f04033d624",
+        "triangles": 6192
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.51336237474915,
+        14.999138117276894,
+        31.883888186358735
+      ],
+      "normals": "smoothed",
+      "sha256": "c9d2d6a9552f6b48bf838481cb5537fa12423f8d4a085c47b156c2c405d378b9",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link0.STL",
+      "source_sha256": "df78fbca5ce7ba5b0cc539efe19851121816ca147ffc432642c2ee4fb84208dd"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6017083525657654,
+          0.5769999623298645,
+          0.7628499865531921
+        ],
+        "aabb_min": [
+          -0.28999999165534973,
+          -0.6044999957084656,
+          5.960398841153847e-12
+        ],
+        "area": 3.7250247524237734,
+        "centroid": [
+          0.22263665565502627,
+          0.009332618572357005,
+          0.3105905328385479
+        ],
+        "digest": "ece3cc68aa96fa23e598d8c29cb8ecdb8a413aa4df3886b608e6dc593b59c307",
+        "triangles": 13180
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.6811774439474733,
+        12.915807860482909,
+        18.98953617856417
+      ],
+      "normals": "smoothed",
+      "sha256": "ac3c4b087cd9394f47b831a5d0f57e1fe4a1a2f0fddb3d49bfb41f988aea24ce",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link1.STL",
+      "source_sha256": "7363532c7af21969135c5aaabae0f4de66d21d2ba383eb0020a6175ab247ebcb"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.14733392000198364,
+          0.1912499964237213,
+          1.2074999809265137
+        ],
+        "aabb_min": [
+          -0.1429959535598755,
+          -0.14949999749660492,
+          -0.14231348037719727
+        ],
+        "area": 2.0585385411657655,
+        "centroid": [
+          0.022774095167740965,
+          0.0007851704434067592,
+          0.5143553985670083
+        ],
+        "digest": "b868f307822af50149efbb362e50ac1e35d59f6f6007849aede3a65440fb7735",
+        "triangles": 2836
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.3943114801752908,
+        14.479107845397216,
+        20.706812968384515
+      ],
+      "normals": "smoothed",
+      "sha256": "840258c902788ce10b69d6fa048673672aa1b54d9911a49989c6458f2fd5b03b",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link2.STL",
+      "source_sha256": "1cd8a683ef738ed7a702fbda45e7f6a915ca26d9a55057aa1e5249ea4fdb6c56"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1770000010728836,
+          0.2800000011920929,
+          0.4399999976158142
+        ],
+        "aabb_min": [
+          -0.35374119877815247,
+          -0.24250000715255737,
+          -0.07225236296653748
+        ],
+        "area": 1.1595061408362768,
+        "centroid": [
+          -0.039489958483836,
+          0.013548074325504325,
+          0.17325757948775583
+        ],
+        "digest": "35d633e03c1c1165476bb0701658b53c47e3ee93a1b6d29f6c7d3904fbe915e2",
+        "triangles": 7040
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.429777037777603,
+        14.282218615504979,
+        19.200551257701886
+      ],
+      "normals": "smoothed",
+      "sha256": "2ee053ca3a280dda84805eb8e4f4dbb2b85649cc05729aa1d2cbb4745932960b",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link3.STL",
+      "source_sha256": "f8fa04fc3fa342bf4297a885d4b09c153113c2a78a4b6d8fb2ad36de33d0e30b"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.0835800170898438,
+          0.1914999932050705,
+          0.1557559072971344
+        ],
+        "aabb_min": [
+          -1.5765166949677223e-13,
+          -0.1980000138282776,
+          -0.1557559072971344
+        ],
+        "area": 1.1843499445549601,
+        "centroid": [
+          0.5620859746449988,
+          -0.0011964122062833947,
+          0.0020283452145662757
+        ],
+        "digest": "7b55c22ceaa96fc432c19899655e91475eb1c620dfc56d22e481f3e4d593611d",
+        "triangles": 8015
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.269209227175167,
+        11.971136809049606,
+        17.392382206226824
+      ],
+      "normals": "smoothed",
+      "sha256": "35103e613c8f0b233b5f97ad0e5365c1a7ed33b9de6bcf5db31c791ae4a37d9c",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link4.STL",
+      "source_sha256": "a81711da6dac349b0be7cea64d835f7bbd63b0e668815fd7978ed92f29f286d7"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1850000023841858,
+          0.09000000357627869,
+          0.08150000125169754
+        ],
+        "aabb_min": [
+          -0.1054999977350235,
+          -0.08049999922513962,
+          -0.07699999958276749
+        ],
+        "area": 0.3273696215359984,
+        "centroid": [
+          0.04083317677579173,
+          0.0024898287540495783,
+          -6.93335442138165e-05
+        ],
+        "digest": "d6c22eed5e235f98e235a26e0c5469d248ca4ca1034ef77ffcafddd9a234dadb",
+        "triangles": 2356
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.5921868267973439,
+        13.120028167559996,
+        16.122754742506682
+      ],
+      "normals": "smoothed",
+      "sha256": "1c6f678d4b54e84c7160a0f6269bcd07d1061f2f4d897b2c7558f63f256a7272",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link5.STL",
+      "source_sha256": "8a9dbc1b35d71929968a1b94fdef17fe584141cd55c7f9491ce74c9a6f0bc8b6"
+    },
+    "comau_ros2_client/comau_description/nj130-26_description/meshes/link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04500000178813934,
+          0.07599984854459763,
+          0.07450000196695328
+        ],
+        "aabb_min": [
+          -3.863576125695545e-14,
+          -0.07594823837280273,
+          -0.07575247436761856
+        ],
+        "area": 0.07159063951627823,
+        "centroid": [
+          0.025196686500971448,
+          4.1650159849184144e-06,
+          -0.00039644733688569677
+        ],
+        "digest": "4d8daacd04b2c9d7d772b717040252248d2f1660ed1ebbfe54d4718326ddf64b",
+        "triangles": 1150
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0006794579358877167,
+        14.999271406362219,
+        31.883963142929705
+      ],
+      "normals": "smoothed",
+      "sha256": "5ddc52e443d2738044a391dbfe7f13f148e8edc572a7948dc89b23cf43051a9b",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj130-26_description/meshes/link6.STL",
+      "source_sha256": "f594fb9fbd999a51bf906555b4f4814584d103fed254ed1bb585d235261b14b9"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6574604511260986,
+          0.6234999895095825,
+          0.7549999952316284
+        ],
+        "aabb_min": [
+          -0.28999999165534973,
+          -0.6610000133514404,
+          1.1175871339474952e-10
+        ],
+        "area": 4.208979998199853,
+        "centroid": [
+          0.2550655574619673,
+          0.007633493007634209,
+          0.3165440139006982
+        ],
+        "digest": "1e63b74f1946ea88fceeeb48e1ed83bbd9c5a45992bc49e72febf71847f3bff1",
+        "triangles": 15600
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.0562768579498716,
+        13.85093339971288,
+        20.04939947999785
+      ],
+      "normals": "smoothed",
+      "sha256": "f919527561777d5fcadd5e2b6ee5e1f7694eae42b6fb763eceadc62958d472d4",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link1.STL",
+      "source_sha256": "7079677b671119672f2b78a6358ea313d8f586fa7e1e51e4f2ee1ec5463434e8"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.16799701750278473,
+          0.19354000687599182,
+          1.2349883317947388
+        ],
+        "aabb_min": [
+          -0.17000000178813934,
+          -0.14949999749660492,
+          -0.16795893013477325
+        ],
+        "area": 2.4094614827336867,
+        "centroid": [
+          0.02236603226911011,
+          -0.0019227542905549113,
+          0.5192720229393039
+        ],
+        "digest": "8d3fc276e81c9ee3012e53ab5434fbeb5a4cc04291abaff323aeb6440ee21485",
+        "triangles": 5244
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.565444185916716,
+        14.693163886465415,
+        21.116744471117745
+      ],
+      "normals": "smoothed",
+      "sha256": "472aa2c313532f6b7d18714e5dad2f474b6d1a60c045e3a3589bdc8c583c9b56",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link2.STL",
+      "source_sha256": "03f5519395c5c8b700ca1c792ac1c81052670fdb48c70598c50123d9295be139"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.13699999451637268,
+          0.33079081773757935,
+          0.45499998331069946
+        ],
+        "aabb_min": [
+          -0.40149998664855957,
+          -0.2745000123977661,
+          -0.0822182297706604
+        ],
+        "area": 1.8498759913029899,
+        "centroid": [
+          -0.1197788104401354,
+          0.02728748144999301,
+          0.19549504542398133
+        ],
+        "digest": "a08eb94cd3b550e4d70ed8553c3730f1565991803ac4149a56b69de8f27bef27",
+        "triangles": 12126
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.6845333475770177,
+        13.902032980540172,
+        20.277273048901407
+      ],
+      "normals": "smoothed",
+      "sha256": "aa0f120a3845c0a3c9bb440fc99b1facbbc03137f587a7f01322adc322d38528",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link3.STL",
+      "source_sha256": "7316918cf3706dbae807e6c6e3eb5709957d08c1600f1578fb9b14aca1d46d4d"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.1313300132751465,
+          0.17100000381469727,
+          0.1553816944360733
+        ],
+        "aabb_min": [
+          0.0,
+          -0.15498776733875275,
+          -0.1553816944360733
+        ],
+        "area": 1.224005622061054,
+        "centroid": [
+          0.4978742870153872,
+          -0.007770582548147708,
+          0.00038444921392282485
+        ],
+        "digest": "41c9212f4902f115280b158a3ab35b614a8879c08b97249aa7134b7469323ed5",
+        "triangles": 8062
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.420575479287308,
+        12.134273948057634,
+        16.038276340748652
+      ],
+      "normals": "smoothed",
+      "sha256": "080d35d72dfb1d1a4459fea194ed2463c06655701ef1603c692be6e1159b4e10",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link4.STL",
+      "source_sha256": "1e88d2d3e3cdf9493503341902f4ebeecc97713b50552a956d8386bf92f21bdd"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.21379949152469635,
+          0.17499999701976776,
+          0.11092223227024078
+        ],
+        "aabb_min": [
+          -0.11118292063474655,
+          -0.16289998590946198,
+          -0.11092223227024078
+        ],
+        "area": 0.3769118620767642,
+        "centroid": [
+          0.06602235893729709,
+          -0.007509081715685541,
+          0.0002093967587422048
+        ],
+        "digest": "38a39cb97a9c46af09cb7928821a86efa665b2f746fa9e171a0c7040f1720bef",
+        "triangles": 3720
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.4324272643330556,
+        11.837815824187249,
+        15.304099343128712
+      ],
+      "normals": "smoothed",
+      "sha256": "b7433f622150e82d4dc0a6fb95a974c60d616dc1ebc69450b00f26e7937b5d3e",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link5.STL",
+      "source_sha256": "494deb45b8c13ec9619c167fd9eba1ef517d63dce739172073268bb992247797"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.039500001817941666,
+          0.09466999769210815,
+          0.0949999988079071
+        ],
+        "aabb_min": [
+          7.748603980672897e-10,
+          -0.0949999988079071,
+          -0.0949999988079071
+        ],
+        "area": 0.0971144142489127,
+        "centroid": [
+          0.022668510911946157,
+          -0.00045034810934376483,
+          0.001048899860475667
+        ],
+        "digest": "ac10cecb31b9822c3b148406c06a6d8e7c3a61a619c86844997d8836eb4603bc",
+        "triangles": 2152
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.056742053083664,
+        16.155360101333812,
+        30.867612346463652
+      ],
+      "normals": "smoothed",
+      "sha256": "d06bf958ba938063a9c9d87dfc5e8a5000e6d67e91e212d7fca692c1e1171bc7",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/Link6.STL",
+      "source_sha256": "a72adede3c6d1b14e1b000a50f3aae1dcc0ed5403a9fd569d983a6129aa82caa"
+    },
+    "comau_ros2_client/comau_description/nj220_description/meshes/nj220/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3499999940395355,
+          0.3499999940395355,
+          0.3540000021457672
+        ],
+        "aabb_min": [
+          -0.43143683671951294,
+          -0.3499999940395355,
+          -6.4033581501863095e-18
+        ],
+        "area": 1.8132241720221547,
+        "centroid": [
+          -0.03708019342903878,
+          4.27072784670002e-05,
+          0.13540186776073276
+        ],
+        "digest": "7eead71200fef44e1957b048423bff0e1f3df2e6decf8df333f311e7af4d9a34",
+        "triangles": 6686
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.831570764071528,
+        14.999271406362244,
+        21.684990967341562
+      ],
+      "normals": "smoothed",
+      "sha256": "f8b81b75396048447a3a82e95014da3fa7c2411744a0e363f798280720501e72",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj220_description/meshes/nj220/base_link.STL",
+      "source_sha256": "a332424b337440e8e7df924a9a9b90463beb8aae214a45536b3bfa591ec21d0a"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6007793545722961,
+          0.23200000822544098,
+          0.4637714624404907
+        ],
+        "aabb_min": [
+          -0.28200000524520874,
+          -0.22499999403953552,
+          -0.05800000950694084
+        ],
+        "area": 2.0670620678777643,
+        "centroid": [
+          0.17677847087197535,
+          0.004332214066450351,
+          0.15356933131986644
+        ],
+        "digest": "11f7fa88593185c262c5bdc3bc8df34a84bf087ce0c80da9bd9e03a98dcfc5bd",
+        "triangles": 14970
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.5476189502125637,
+        14.861887055194826,
+        21.815247992572214
+      ],
+      "normals": "smoothed",
+      "sha256": "9c9e5a5ceb4544de9d5e6ffe802a30c5ba5686874aea0ada49cd7898b7cf0767",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link1.STL",
+      "source_sha256": "1ebf61ce1283a329763db3ca007f5ed60f641cd1ddafd004d6e152b81d175476"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.16992852091789246,
+          -0.05249999836087227,
+          0.9860820770263672
+        ],
+        "aabb_min": [
+          -0.14300000667572021,
+          -0.31850001215934753,
+          -0.14300000667572021
+        ],
+        "area": 1.4823485984317395,
+        "centroid": [
+          0.0060716807606658076,
+          -0.20224246802748955,
+          0.42180417711181956
+        ],
+        "digest": "44a132bddebe2536a6db4b517984849c451b9e4e6e4f3341e3cc90deca7a88c2",
+        "triangles": 5428
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.338194982827673,
+        14.163510721238124,
+        21.111107791468083
+      ],
+      "normals": "smoothed",
+      "sha256": "3e95bbd984b8d4fb4f6ccf74f6ab4d45fa5b596ae0a2ebdbeb0709a15c5a3c38",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link2.STL",
+      "source_sha256": "d5fcf3e02ac1d295979be1ff18306e009d98df90ab0aea2bacf749a1ca46d534"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.206861212849617,
+          0.22200000286102295,
+          0.3499999940395355
+        ],
+        "aabb_min": [
+          -0.29100000858306885,
+          -0.3194657266139984,
+          -0.2045000046491623
+        ],
+        "area": 1.3697808362520647,
+        "centroid": [
+          -0.005285053832640725,
+          -0.004225385454920424,
+          0.1296592319460766
+        ],
+        "digest": "609c515779384a1890c70f2d6dd127e11a2aa087b4405041a76f1e6802dabd68",
+        "triangles": 14434
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.8277661037808652,
+        14.998804892935672,
+        18.253724915472198
+      ],
+      "normals": "smoothed",
+      "sha256": "5a5dc86c07a99886df58536052591c736b479eb26094e508c39b2a1c821c6ede",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link3.STL",
+      "source_sha256": "1ba5a9e1df24d69625767db8ad471763b9befcd0bc857d4fa52fe7536cdec7dc"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.8926266431808472,
+          0.148499995470047,
+          0.13473503291606903
+        ],
+        "aabb_min": [
+          0.0009999998146668077,
+          -0.13500000536441803,
+          -0.1349954754114151
+        ],
+        "area": 1.539138764340181,
+        "centroid": [
+          0.4106069255322685,
+          -0.0005316400773134583,
+          -0.008959302526964454
+        ],
+        "digest": "55b1efe027c7c7cff1d392df75513686feb2e9fb0a66b710deaea576c8ca77ba",
+        "triangles": 17168
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.913089373784611,
+        12.483362287000851,
+        17.914159965136985
+      ],
+      "normals": "smoothed",
+      "sha256": "f234b09bb4a75dcd57e9e40528999a3bb3fb266324b8c32ae5548db4fd9f9d83",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link4.STL",
+      "source_sha256": "863cbeeebb25c0476a49665912133e5712ccbc990f731494cba260dcf9438043"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.17666999995708466,
+          0.13184396922588348,
+          0.284105122089386
+        ],
+        "aabb_min": [
+          -0.20140396058559418,
+          -0.10769906640052795,
+          -0.04325000196695328
+        ],
+        "area": 0.603473782591607,
+        "centroid": [
+          0.027158206682951224,
+          -0.0005485101009590403,
+          0.14481716888549742
+        ],
+        "digest": "a6d0bd572c33b0c0b92b8b4915f0b71f6a121b6d117bdd7d00e325f1feb2d019",
+        "triangles": 10614
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.8013487725165684,
+        14.386907059985845,
+        18.389541788988023
+      ],
+      "normals": "smoothed",
+      "sha256": "79fc0bef908fc7b6052a28ac3274efad56eed4cd69af2d122a02e3d5c6890c9a",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link5.STL",
+      "source_sha256": "262dc5185955ce2e1fbeda164d19516db8dab26dea4dc20c00032f8eeebfe151"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.033799998462200165,
+          0.13198736310005188,
+          0.125
+        ],
+        "aabb_min": [
+          -0.00819999910891056,
+          -0.125,
+          -0.125
+        ],
+        "area": 0.15249026725485187,
+        "centroid": [
+          0.014314079071956245,
+          0.0025003048474484613,
+          0.002446793337032309
+        ],
+        "digest": "0aa9449931621782bb08c20127fb1f365b21df2d9ccd1695d844aaa5bfc05311",
+        "triangles": 2152
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0014161222562065737,
+        14.999213092599405,
+        31.883954177933862
+      ],
+      "normals": "smoothed",
+      "sha256": "81dadafdbbff910b3c2d63d660eb638ddc045c53815d580fa0cecb7da250d342",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/Link6.STL",
+      "source_sha256": "fbfc4a17e0482b603d5126f73616b5d1d73d50ff8fa70e98a0b8569f4a54e53c"
+    },
+    "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.29499998688697815,
+          0.327598512172699,
+          0.3720000088214874
+        ],
+        "aabb_min": [
+          -0.5073975920677185,
+          -0.327598512172699,
+          0.0
+        ],
+        "area": 3.617082068812895,
+        "centroid": [
+          -0.06450170773924654,
+          5.15053346779919e-05,
+          0.1771941165701434
+        ],
+        "digest": "eb959849955fced6ccbcee9194c6ec4183c146db6539a97e2611259dc60fdfa2",
+        "triangles": 163428
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.704298943683789,
+        14.99977391334034,
+        19.276423548228845
+      ],
+      "normals": "smoothed",
+      "sha256": "7ebd54cbe8423554a5858d7744886ece0a5d3d4b977eba50e0dcc0a2310e1c5b",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-110_description/meshes/nj4-110/base_link.STL",
+      "source_sha256": "7719bf10948a1714eede62ffef4c2949e6d5e46cadda79479e66f25e3b48235c"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3499999940395355,
+          0.3499999940395355,
+          0.3540000021457672
+        ],
+        "aabb_min": [
+          -0.43143683671951294,
+          -0.3499999940395355,
+          -1.2220184564102786e-15
+        ],
+        "area": 1.8132279548782904,
+        "centroid": [
+          -0.03708057416422528,
+          4.3006482210993996e-05,
+          0.13540186988903052
+        ],
+        "digest": "ffd56b3905944f6516491247f830f34f4189aacb1372536ebccba1ac9e1f1e4d",
+        "triangles": 6722
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.8652600379822504,
+        14.999271406362244,
+        21.270600523069678
+      ],
+      "normals": "smoothed",
+      "sha256": "1e54af759beea6d6c842659b438cc5bfc27a3abc595f35a134ef27154b6f7a11",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/base_link.STL",
+      "source_sha256": "8cabf3d24fd74ec14bd0ca46a751604282cf862e00bf83fae6b5066c5ebfeb00"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6574604511260986,
+          0.6234999895095825,
+          0.7794516682624817
+        ],
+        "aabb_min": [
+          -0.28999999165534973,
+          -0.6859999895095825,
+          0.024451641365885735
+        ],
+        "area": 4.228270968096959,
+        "centroid": [
+          0.25583658890012434,
+          0.004489264510580073,
+          0.34184460614986223
+        ],
+        "digest": "660cb1204f3cde83744ca82ade8628dd8abc0069c642e75ec39de134fb26ab18",
+        "triangles": 15262
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.8788137175781364,
+        14.470856852416068,
+        19.879414840514624
+      ],
+      "normals": "smoothed",
+      "sha256": "cc2809fb8c7c42b770d96ee4810beca0fc0982c6b731ec62fa3de3681f9ca4ec",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link1.STL",
+      "source_sha256": "42014e9da62dfa3e2f59e148b3693d6469c6ef9ddecfa5b6047d3804cc7c442d"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.16799701750278473,
+          0.19354000687599182,
+          1.2349883317947388
+        ],
+        "aabb_min": [
+          -0.17000000178813934,
+          -0.14949999749660492,
+          -0.16795893013477325
+        ],
+        "area": 2.410177967909881,
+        "centroid": [
+          0.022460220633895335,
+          -0.0019316122218623161,
+          0.5192904975937054
+        ],
+        "digest": "fe3269dcfa2e17b7491d923b048579f3d8b9b1ac5931bc3dbb6ccf7fb54bcaa2",
+        "triangles": 6246
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.872622020996441,
+        14.824719116461525,
+        21.304374264900368
+      ],
+      "normals": "smoothed",
+      "sha256": "46296cfb1b695934bd99dfed1b88cad3da8b7a6dfdce96bd6b23391977951520",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link2.STL",
+      "source_sha256": "e91cf2332db682cc08ec8091c2bc0db82eee41618d45b86a3f70fa0cc18ca7a6"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.13699999451637268,
+          0.3309114873409271,
+          0.45500001311302185
+        ],
+        "aabb_min": [
+          -0.2199999988079071,
+          -6.931495494629436e-15,
+          -0.07988747954368591
+        ],
+        "area": 0.7109822134265138,
+        "centroid": [
+          -0.040956939435836,
+          0.13495042858047354,
+          0.21392604060941264
+        ],
+        "digest": "1ac1c9736ee1176c617fa52c9bdd372c7eb6aa861c440f96875082ae5ab873be",
+        "triangles": 4072
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.9710810372001049,
+        11.970099148931201,
+        16.228380954855908
+      ],
+      "normals": "smoothed",
+      "sha256": "8592ef121c8789d9e29e66d1eb4d424283bd002ab5cd86624ecc3fcfe4a09eb5",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link3.STL",
+      "source_sha256": "91dacb3b5601af8c4471c625561c3a500fb9fc4445e0247dc38f29317fe72142"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.390581727027893,
+          0.17100000381469727,
+          0.1558055579662323
+        ],
+        "aabb_min": [
+          -0.010643882676959038,
+          -0.15600000321865082,
+          -0.1558055579662323
+        ],
+        "area": 2.1371553128135248,
+        "centroid": [
+          0.6266284003513803,
+          -0.0002491692642467247,
+          -0.011913144021849871
+        ],
+        "digest": "6610831d6c888aefacf5e46bde92f217392a369ae958544944914635da30a531",
+        "triangles": 14556
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.1020198948541964,
+        10.997629474515369,
+        15.463087570139532
+      ],
+      "normals": "smoothed",
+      "sha256": "ac7b0c359c51a7b8cb4281252b8d40b423c501d3e3d8892315d15666f29b5874",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link4.STL",
+      "source_sha256": "44f5ef6e53efe29c5977040c6725641915f94fbb56fbd46a62d3c773937fb3dd"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.2620947062969208,
+          0.13996785879135132,
+          0.43206503987312317
+        ],
+        "aabb_min": [
+          -0.11644495278596878,
+          -0.10769906640052795,
+          0.09875669330358505
+        ],
+        "area": 0.617106636972807,
+        "centroid": [
+          0.10739191697222876,
+          -0.00041600589052582636,
+          0.28669188866458784
+        ],
+        "digest": "8b402f2bc4f354349cc326d1b67e741d4f38e8e6dfa985a92ab8ef670533001e",
+        "triangles": 9024
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.1056226094389876,
+        14.377677947394854,
+        18.056526113403915
+      ],
+      "normals": "smoothed",
+      "sha256": "8127637e9756379bdd985e7c50f61f621631b5a276ec4cdf6f8b8ab895864da8",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link5.STL",
+      "source_sha256": "f5916404023f8cb192974d7437d4f6bc5928af4e9af5669d36910914ddc8d8e6"
+    },
+    "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.094873808324337,
+          0.1548745036125183,
+          0.1550000011920929
+        ],
+        "aabb_min": [
+          -0.0007261898135766387,
+          -0.1548745036125183,
+          -0.13099999725818634
+        ],
+        "area": 0.24155347664047114,
+        "centroid": [
+          0.0522568232487584,
+          0.0019801941930049313,
+          0.005959656531574253
+        ],
+        "digest": "60badcd7adef1eba553615097a750391d749f022b2b3995b89e95cad51c547ac",
+        "triangles": 3744
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.6546873735263485,
+        14.999271406362244,
+        31.883936858638826
+      ],
+      "normals": "smoothed",
+      "sha256": "c35a84019cbc13a6a848f8f474e81a3b84233dfb03117f0649b79ae2d80d0170",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj4-170-29_description/meshes/nj4-170-aura/link6.STL",
+      "source_sha256": "1efa33a0390fdb4fa3969f14aea59010783bf530ede0d333eadcf076ccd3b4fd"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.29499998688697815,
+          0.32742103934288025,
+          0.35100001096725464
+        ],
+        "aabb_min": [
+          -0.39343684911727905,
+          -0.32742103934288025,
+          0.0
+        ],
+        "area": 1.52927984008226,
+        "centroid": [
+          -0.04626380084118912,
+          0.0007429590993484654,
+          0.14206090100284444
+        ],
+        "digest": "7c3400e80b7ab6f3c5f887039d9984e9308d030b4798f832f170d17738d2d80a",
+        "triangles": 6080
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.2516167531231552,
+        14.93991494972106,
+        31.88396062663591
+      ],
+      "normals": "smoothed",
+      "sha256": "97eab19c9985e7bc4b150a8413b53c7d912bc29485cd03f8660ca496d8f8b128",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/base_link.STL",
+      "source_sha256": "a27b845672ad09c89249cc9dad3e254028f7ebf87ba544dbbff102b44e5958ca"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6007793545722961,
+          0.02655252441763878,
+          0.23200000822544098
+        ],
+        "aabb_min": [
+          -0.28200000524520874,
+          -0.4637714624404907,
+          -0.22499999403953552
+        ],
+        "area": 1.952890880424852,
+        "centroid": [
+          0.17408939601424417,
+          -0.15698237367793483,
+          0.004586684134378942
+        ],
+        "digest": "ef873beba1b1ebc610ad47c5a77c2dd89ed968ff370bf6a0367e5a2c50187469",
+        "triangles": 14166
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.3772810107374913,
+        14.988288848978218,
+        22.11379266702455
+      ],
+      "normals": "smoothed",
+      "sha256": "91c62b069a437ff3489d68f31144c3158cdbe661d5e4a0885e1ee53c40486c8e",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_1.STL",
+      "source_sha256": "7c6830e3d09b94468f1ae96607d34ba86204844cd6aecf77785ce1b92399c5b0"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.9860820770263672,
+          0.16992852091789246,
+          0.13099999725818634
+        ],
+        "aabb_min": [
+          -0.14300000667572021,
+          -0.14300000667572021,
+          -0.13500000536441803
+        ],
+        "area": 1.4823480806323028,
+        "centroid": [
+          0.42180530314696035,
+          0.00606384626670559,
+          -0.01873730555857408
+        ],
+        "digest": "13a8f2d3a0b61911d8c207dfc45b91f685c20e8b46bcd05e033d207aecf3bd16",
+        "triangles": 5108
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.499477492658822,
+        14.161982490885723,
+        21.11132127056223
+      ],
+      "normals": "smoothed",
+      "sha256": "f3d16d757701b4da449ccc4e1c89b14800c9e09524bfbe4dc114eb1746645683",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_2.STL",
+      "source_sha256": "67481832360ff5654f9cdfc04a98c2b171655e5eaa6568a3bd737d22a44da09f"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3499999940395355,
+          0.0015000023413449526,
+          0.206861212849617
+        ],
+        "aabb_min": [
+          -0.2045000046491623,
+          -0.40549999475479126,
+          -0.296999990940094
+        ],
+        "area": 1.4803915414055013,
+        "centroid": [
+          0.13365120681510614,
+          -0.17719477589262927,
+          -0.01704142351295658
+        ],
+        "digest": "416d9978ebc4efbaa9cf868be105d8f405c16fccf38c67599022471b6885b3f6",
+        "triangles": 27120
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.4901257568543524,
+        14.42604717754152,
+        17.866734243139373
+      ],
+      "normals": "smoothed",
+      "sha256": "b7db880af0132f58ef0aa21a71f2a2b5daa83ce78ae8c59692f6619dd1dc5796",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_3.STL",
+      "source_sha256": "d61f2b16638dab949500e0b29e47d8b8b74623f226ceb0e1689f104f09aa163e"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1349860578775406,
+          1.0507500171661377,
+          0.148499995470047
+        ],
+        "aabb_min": [
+          -0.1349860578775406,
+          0.16850000619888306,
+          -0.13500000536441803
+        ],
+        "area": 0.7234616496048074,
+        "centroid": [
+          7.224917710997758e-05,
+          0.5237126672750757,
+          -0.005683884217944134
+        ],
+        "digest": "dd4725677bf726bf952b84266b802130e409c086b3f315521d6f34249983b615",
+        "triangles": 15504
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.950721320051803,
+        15.000741050803425,
+        19.947385698160915
+      ],
+      "normals": "smoothed",
+      "sha256": "cc188a23e2a1b60aa0c0b7caf5d6e3af3dd6ff2d1f5cb5ec611f282c8d29c68e",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_4.STL",
+      "source_sha256": "7ce1ec84261d236565fa6b6f04795138828c4e2ac3f1f0ac4da9cb61d8ca9a61"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.08199513703584671,
+          0.12999999523162842,
+          0.1550000011920929
+        ],
+        "aabb_min": [
+          -0.08199513703584671,
+          -0.0989999994635582,
+          -0.09075000137090683
+        ],
+        "area": 0.1990525150056887,
+        "centroid": [
+          3.6460374303068694e-07,
+          0.029979865631019058,
+          0.04326644497350802
+        ],
+        "digest": "4b647c4879dc93cf2686a53a943e89f966d5a67b8372a0a81afb2bf201144321",
+        "triangles": 2046
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.008643118674529,
+        9.265044453741254,
+        13.846093275713676
+      ],
+      "normals": "smoothed",
+      "sha256": "94666d8aab80a97bb41bc1d882f06210c7e2f0d8eee887052b44537a2a7e9d96",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_5.STL",
+      "source_sha256": "faea4ef3912629aee94b1412be9800d2f34bf3158626329dcf2cdb93bbd7d191"
+    },
+    "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06199999898672104,
+          0.06393177807331085,
+          -1.7763568394002505e-15
+        ],
+        "aabb_min": [
+          -0.06398076564073563,
+          -0.06174999848008156,
+          -0.02500000037252903
+        ],
+        "area": 0.03665997492783697,
+        "centroid": [
+          -0.0005571849316741452,
+          0.0006610456020290984,
+          -0.010080456926092982
+        ],
+        "digest": "f0e2988c6b53cfb9b037eb488af0d4de70aa56a0220b3267975fcec6fac085fb",
+        "triangles": 1056
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0,
+        14.999295525140674,
+        18.8915902181688
+      ],
+      "normals": "smoothed",
+      "sha256": "d39a6c2d005561ce3b7b8845e49eb728883f1498c04a1d2758c0bd41eb0887a8",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/nj60_description/meshes/nj60/link_6.STL",
+      "source_sha256": "517463591471e9088c2cd959ad8f4f41697290c66914d4f1f2b1c2a68d60334c"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10523459315299988,
+          0.09889576584100723,
+          0.24199999868869781
+        ],
+        "aabb_min": [
+          -0.15681016445159912,
+          -0.09889576584100723,
+          0.0
+        ],
+        "area": 0.45692102621446085,
+        "centroid": [
+          -0.01699451790701183,
+          6.852211160767568e-05,
+          0.1038314326133324
+        ],
+        "digest": "735a40da4f60f211965bae3e0558415f641cb670e19061b79a2f9b02029cc285",
+        "triangles": 6344
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.931223955609421,
+        11.324525977378986,
+        15.000768255999361
+      ],
+      "normals": "smoothed",
+      "sha256": "dddf49c0611766e8b490159df14a91f3cffe4577ccde92f66cdcbe398a8b0154",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/base_link.STL",
+      "source_sha256": "e957c918b6d15fc6213a0772332560da1f40e737499400c255b0b38672757eee"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/gripper_realsense.glb": {
+      "geometry": {
+        "aabb_max": [
+          68.93541717529297,
+          75.73213195800781,
+          239.85000610351562
+        ],
+        "aabb_min": [
+          -68.93531799316406,
+          -136.86349487304688,
+          1.7881390022012056e-06
+        ],
+        "area": 200049.2968117213,
+        "centroid": [
+          -0.5939773519138721,
+          -30.45345399253954,
+          120.6461826447098
+        ],
+        "digest": "b8921bab2c6172aba9d31b43215864324e8574686c0a62f4a8bc94fb79f1b88e",
+        "triangles": 56714
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.800094965929066,
+        13.481410146115882,
+        19.496192891656232
+      ],
+      "normals": "smoothed",
+      "sha256": "31906a7d52b46312545d60fdc2f1bc5ee37cd7373dc7a8eef39d28e6370fffab",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/gripper_realsense.STL",
+      "source_sha256": "b66b06d2ab367535c1cf8476b780405c7535bdf0fd3f535c1533433b0e55a124"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1176299899816513,
+          0.11111512035131454,
+          0.2431885302066803
+        ],
+        "aabb_min": [
+          -0.1019652709364891,
+          -0.11111525446176529,
+          4.053115620905601e-09
+        ],
+        "area": 0.28555638874639727,
+        "centroid": [
+          0.027850276751197042,
+          0.00033259512827678295,
+          0.10832227289152248
+        ],
+        "digest": "5c55b8bca5f906529aabb818628324589c7b441e33d8a80239b22a351c33630a",
+        "triangles": 9654
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.203454387690538,
+        11.539439387075669,
+        17.283264595561285
+      ],
+      "normals": "smoothed",
+      "sha256": "722de3209f93f62d5862cc4c40d1bb68ed510dab40d66bbcfd6c2c198ab0e387",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_1.STL",
+      "source_sha256": "e3acc4253e96d2ed9133ead532e1c352d18c465dee5915b7339b5735fa65d9fa"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.08076214790344238,
+          0.3281559646129608,
+          0.17614378035068512
+        ],
+        "aabb_min": [
+          -0.07100000232458115,
+          -0.0708448588848114,
+          -0.05413367971777916
+        ],
+        "area": 0.4934081974555541,
+        "centroid": [
+          0.012260225141797667,
+          0.1233829982191148,
+          0.06479257244704265
+        ],
+        "digest": "3b01bcdee8c3a3073b64209c7312760ea7f5b3fc2a2ea522dce7bad00ce68e14",
+        "triangles": 14168
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.097551395382499,
+        12.497538740433003,
+        21.709744762076195
+      ],
+      "normals": "smoothed",
+      "sha256": "bc7d1e8c39f48bfb280df84f47768ade00cda83031ca1256064d94026943e4cf",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_2.STL",
+      "source_sha256": "a7c8c82150d785437c621bb3b3ec0c2f350256bf1144396909038d93dab83e32"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10135667771100998,
+          0.03975122049450874,
+          0.054499998688697815
+        ],
+        "aabb_min": [
+          -0.07400000095367432,
+          -0.09955918043851852,
+          -0.057500001043081284
+        ],
+        "area": 0.1813655613287794,
+        "centroid": [
+          0.01575084070147246,
+          -0.016571579894736104,
+          -9.458954381938945e-05
+        ],
+        "digest": "cb4fb9aadb5df236a0d7d9ead41c28a96e31caf68f5f98df0f6f4de8afa15e6d",
+        "triangles": 10563
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.534488193114031,
+        11.690667226919992,
+        17.26852644681501
+      ],
+      "normals": "smoothed",
+      "sha256": "62c35c6f1e74a37a10e357b488ef821215ba0becaf671c6924eda8afd6491f65",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_3.STL",
+      "source_sha256": "34e626c150601d14736c2dea78610e50f2c3c790d8ba0f480b7462224a9d7b7a"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0754999965429306,
+          0.06628455221652985,
+          0.017999999225139618
+        ],
+        "aabb_min": [
+          -0.06036635860800743,
+          -0.06628455221652985,
+          -0.28814950585365295
+        ],
+        "area": 0.3612390794722937,
+        "centroid": [
+          -0.0028814891071969485,
+          -0.0005425471072469024,
+          -0.1288330827525255
+        ],
+        "digest": "5ac57f9cff78ff82c4ed3322a25eae1b0a19877408a68ca0799fc6493d10429e",
+        "triangles": 25436
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.8364892189935835,
+        13.145084202483604,
+        20.06876611514316
+      ],
+      "normals": "smoothed",
+      "sha256": "0e550a42dd932c808fd92f5389d171372ded4b8301ac07761259a505bed996bc",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_4.STL",
+      "source_sha256": "02274cd1ff9fb65702e22c5b47a7a91c0080473891156eaf46b2264164fa3878"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.035999998450279236,
+          0.035984884947538376,
+          0.029999999329447746
+        ],
+        "aabb_min": [
+          -0.0794999971985817,
+          -0.035988949239254,
+          -0.029249999672174454
+        ],
+        "area": 0.034667942092375226,
+        "centroid": [
+          -0.02316314283412088,
+          9.004631981379586e-06,
+          -0.00021440941205559718
+        ],
+        "digest": "00e76e2dbe1e7897a283c27bff82db29cd860c6f51509d0b94cd96495a52ecbc",
+        "triangles": 2840
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.0218567772387015,
+        13.78724469588404,
+        15.00076899872154
+      ],
+      "normals": "smoothed",
+      "sha256": "958bd3a13e8ad0d7b6112b9b30d6573ebd76474d58181ad175fcb1feae38ea19",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_5.STL",
+      "source_sha256": "7f13628c02acccc285c40e4f3c4155797b30a742ddfa6dc0c05715f437dbf807"
+    },
+    "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.015447059646248817,
+          0.01549999974668026,
+          0.008999999612569809
+        ],
+        "aabb_min": [
+          -0.015447059646248817,
+          -0.01549999974668026,
+          1.5501694372588304e-09
+        ],
+        "area": 0.0029413367147382973,
+        "centroid": [
+          0.0002365259170659158,
+          6.521975466845531e-06,
+          0.004669678819754793
+        ],
+        "digest": "080f00e65b9ec5a0feb0de8af407e3531ce11a5e5ae69bbbffac8d2b0461aa0b",
+        "triangles": 822
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.352227049932054,
+        13.846147889760525,
+        31.751042443645257
+      ],
+      "normals": "smoothed",
+      "sha256": "77f4a5a69596442c9c11b6c2f525f9286330fb81f34dfe4b8a5579ea84349e62",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3-robolab_description/meshes/racer3-robolab/link_6.STL",
+      "source_sha256": "408d31573776d36c1833272c0697f510d917ca1fa1269b40745fd96cd5f5a777"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10523459315299988,
+          0.09889576584100723,
+          0.24199999868869781
+        ],
+        "aabb_min": [
+          -0.15681016445159912,
+          -0.09889576584100723,
+          0.0
+        ],
+        "area": 0.45692102621446085,
+        "centroid": [
+          -0.01699451790687583,
+          6.852211160767568e-05,
+          0.10383143261332527
+        ],
+        "digest": "e99791ef181d4670ca0d51dcde97487ef2f5158a3ae6d0f3c08282e81dc01961",
+        "triangles": 6344
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.931223955609421,
+        11.324525977378986,
+        15.000768255999361
+      ],
+      "normals": "smoothed",
+      "sha256": "de4a931ba21c25a7f868d4793f48f99d9c60c735574b4d359dd31707472c0ad8",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/base_link.STL",
+      "source_sha256": "51aa3efd3db9c6329729177809b0debf79b1853471beaaecda02869aa2509414"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1176299899816513,
+          0.05249999463558197,
+          0.11111512035131454
+        ],
+        "aabb_min": [
+          -0.1019652709364891,
+          -0.19068853557109833,
+          -0.11111525446176529
+        ],
+        "area": 0.2855561584091212,
+        "centroid": [
+          0.027850287233612905,
+          -0.055822322351789966,
+          0.00033262259855580955
+        ],
+        "digest": "280e621f7435f3ac5d62cfbe59bad94f38662d12a12bf48dc1cffd1f8eed1f9f",
+        "triangles": 9652
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.209375473028112,
+        11.539498439784891,
+        17.283568378203523
+      ],
+      "normals": "smoothed",
+      "sha256": "a6d47bbbce5238ced2214b64a420b49e6971f2d2beeaca153966fd5dc26fa1f9",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_1.STL",
+      "source_sha256": "9d7fb97325ffc0e5622c492af6ea58755681435caa54bea7aeffcb5e524271a4"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3281559646129608,
+          0.07100000232458115,
+          0.1151437759399414
+        ],
+        "aabb_min": [
+          -0.0708448588848114,
+          -0.08076214790344238,
+          -0.11513368040323257
+        ],
+        "area": 0.49340834310320003,
+        "centroid": [
+          0.12338305374400381,
+          -0.012260221660918473,
+          0.003792590160259316
+        ],
+        "digest": "4eb589392d4026fe09e47b48dff9e57cec787bb264cb832197490a2af64192ee",
+        "triangles": 14164
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.097506159542592,
+        12.508705673558726,
+        21.708741542741677
+      ],
+      "normals": "smoothed",
+      "sha256": "a265fa60b89dd888ca4263d8d93ea32425d332dccc82866f488bc2d14ffd48ab",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_2.STL",
+      "source_sha256": "6c650bb4ef18177bb39c7a127b44781dc17e16f0b38a68e842620670281d3a78"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.09955918043851852,
+          0.054499998688697815,
+          0.07400000095367432
+        ],
+        "aabb_min": [
+          -0.03975122049450874,
+          -0.057500001043081284,
+          -0.10135667771100998
+        ],
+        "area": 0.18136558496837651,
+        "centroid": [
+          0.01657160515085829,
+          -9.460293964497091e-05,
+          -0.015750842853541332
+        ],
+        "digest": "beba2c7b1e7d382238aa58732931d4e3bb82a39f91f0f44315d5aebff9c2a192",
+        "triangles": 10571
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.537192228744357,
+        11.699668927893299,
+        17.01725291657386
+      ],
+      "normals": "smoothed",
+      "sha256": "0a6a134ab74782670a68e1c347c722c13d6515ba6b5bbec1c340b22db43c8df7",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_3.STL",
+      "source_sha256": "ad73f2636e1135c0be2bb13c5dd39a3fa01437e39cda2ebc91123bb5560004d0"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07549838721752167,
+          0.34714949131011963,
+          0.06628455221652985
+        ],
+        "aabb_min": [
+          -0.06036796420812607,
+          0.04100000113248825,
+          -0.06628455221652985
+        ],
+        "area": 0.3612391116483026,
+        "centroid": [
+          -0.0028830945749014126,
+          0.1878330458714251,
+          -0.0005425453464751876
+        ],
+        "digest": "e9fc7b53f4eb40d34a173cad4c6cc9a0ad5b29f275da898de136896d753f7221",
+        "triangles": 25448
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.815115761802132,
+        13.094856051229444,
+        20.069590889959123
+      ],
+      "normals": "smoothed",
+      "sha256": "b67373c7e3a532a7a88b493e850f4d723ac5786bff6f8ff3d8e295435ad7d202",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_4.STL",
+      "source_sha256": "6e324ce605649a88510543a54c850c5fb379caf33f5a83c4cb305224749157fd"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03598327934741974,
+          0.029249999672174454,
+          0.07943999767303467
+        ],
+        "aabb_min": [
+          -0.035990554839372635,
+          -0.029999999329447746,
+          -0.03605999797582626
+        ],
+        "area": 0.034667942090844533,
+        "centroid": [
+          7.399030850714934e-06,
+          0.00021440941058747592,
+          0.023103143270641963
+        ],
+        "digest": "d684ea440b67cbef5a63c133a69517617090d3d168f2e5337f33a49df65b9cc6",
+        "triangles": 2840
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.7990691911087038,
+        12.615115437159796,
+        15.000759428231978
+      ],
+      "normals": "smoothed",
+      "sha256": "b7711333ee5c34dadd5473ca76c2a5fec66369fcac5d18eca249d17064ec5c97",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_5.STL",
+      "source_sha256": "8e81da567bcd8f8fadd950a52dce2464291d01e5942dbaacfe904da1445c801a"
+    },
+    "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.015448665246367455,
+          0.01549999974668026,
+          -6.000154826324433e-05
+        ],
+        "aabb_min": [
+          -0.01544545404613018,
+          -0.01549999974668026,
+          -0.009059999138116837
+        ],
+        "area": 0.0029413366624255117,
+        "centroid": [
+          -0.0002349203082673832,
+          6.521975509282613e-06,
+          -0.004729678622144949
+        ],
+        "digest": "26e2bc59cd39db07aaf5da1986383ef3cf26aed4a39804db96a232fa7d8d3d42",
+        "triangles": 822
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.352226203719205,
+        13.846147889760498,
+        31.751030401505837
+      ],
+      "normals": "smoothed",
+      "sha256": "5d18d5b1d542602c7e5e46d96d4c2ddd248839199655d58b7e2bf5958730e38c",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer3_0_63_description/meshes/racer3_0_63/link_6.STL",
+      "source_sha256": "1567468d245f1a1eab4745db9122e5f594ded04daafaaef061c79a7a6ddd9a31"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1176299899816513,
+          0.050499994307756424,
+          0.11111512035131454
+        ],
+        "aabb_min": [
+          -0.1019652709364891,
+          -0.19268853962421417,
+          -0.11111525446176529
+        ],
+        "area": 0.28555616252290134,
+        "centroid": [
+          0.02785028767663595,
+          -0.057822324398934984,
+          0.0003326221494906515
+        ],
+        "digest": "1a6f374eb464d44f7dd722d55d6642dd796694cf43a2fb1f211508828692a72e",
+        "triangles": 9652
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.209375545057581,
+        11.539491499872554,
+        17.283568378203523
+      ],
+      "normals": "smoothed",
+      "sha256": "aacd4eeefe9ee7ad3c01396e9096d215131f1f96d51d6530a383675dfd530032",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link1.STL",
+      "source_sha256": "fbd2d8914debba95193d1d1e48819c63d0043970f81f9e3d0eaa9175eee55900"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.4225948750972748,
+          0.07190456986427307,
+          0.11514346301555634
+        ],
+        "aabb_min": [
+          -0.0769994929432869,
+          -0.09910769015550613,
+          -0.11513366550207138
+        ],
+        "area": 0.5861594806387223,
+        "centroid": [
+          0.1916674309214091,
+          -0.020794882515533936,
+          -0.0023197492548701192
+        ],
+        "digest": "08d2923deb8c4509f44755d9a292c782979b718dea70692ee8078d44ad18c94c",
+        "triangles": 37015
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.3004933524844935,
+        13.457599971632693,
+        20.142705472373567
+      ],
+      "normals": "smoothed",
+      "sha256": "2471cc4825f8234c7797dbe8de9fcaea862b3238731978a7cc5111ce6f473521",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link2.STL",
+      "source_sha256": "8875713a2ad1df5971bb5261f5cecbf0562401756ac79aa393229eaaa9524e06"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.09955918043851852,
+          0.054499998688697815,
+          0.0689999982714653
+        ],
+        "aabb_min": [
+          -0.03975122049450874,
+          -0.057500001043081284,
+          -0.106356680393219
+        ],
+        "area": 0.18136558669121516,
+        "centroid": [
+          0.01657160487514649,
+          -9.460289984380117e-05,
+          -0.02075084430505922
+        ],
+        "digest": "15f6f310ee1ed07a176f91dc8651130aea189ede97d7eb7ed0afa8e72365fd7e",
+        "triangles": 10571
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.528543315401417,
+        11.68987586815803,
+        17.01725291657386
+      ],
+      "normals": "smoothed",
+      "sha256": "a2d52bcaa49032520bafc9acf54540c12cc631369febc30b5dcd358dd49f6dd8",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link3.STL",
+      "source_sha256": "8f51b9ed532b1a32077e85e7e1a83ad282671b7022f81ae177fd5ea8e5eed2aa"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07549839466810226,
+          0.42214760184288025,
+          0.06628455221652985
+        ],
+        "aabb_min": [
+          -0.06036796420812607,
+          0.03600000590085983,
+          -0.06628455966711044
+        ],
+        "area": 0.19966425138392918,
+        "centroid": [
+          -0.00034162169364619714,
+          0.221150531874561,
+          0.00016956069296138274
+        ],
+        "digest": "2dbdd67e68a06a3220657a5c9896df01848f0711ce2eeec433d540f049123522",
+        "triangles": 19251
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.97219542595978,
+        12.668047208013759,
+        18.286813487245844
+      ],
+      "normals": "smoothed",
+      "sha256": "4292137bda43388d79ce7f9a888a1654fbea4b8ebc6b073a4e444437fed28eeb",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link4.STL",
+      "source_sha256": "10a6aca4af697802c6514265c412b8245d24f6e9ecfe7791e4729f0013fc1e2d"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03599175810813904,
+          0.02905000001192093,
+          0.08474000543355942
+        ],
+        "aabb_min": [
+          -0.03599496930837631,
+          -0.03019999898970127,
+          -0.03505999594926834
+        ],
+        "area": 0.07969208289541263,
+        "centroid": [
+          6.120371945250178e-06,
+          -0.0003048139117341524,
+          0.04013998760737408
+        ],
+        "digest": "19363104d849e13e7fc30a3a52587356f0b245b1a895dcdf8e5d50674dce181b",
+        "triangles": 27326
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.624965976255153,
+        13.540585021301398,
+        22.06746172862716
+      ],
+      "normals": "smoothed",
+      "sha256": "45decbe97d7e3b0012261d838aebf1cac3d204dc0b0de5ce3e7cfb4a26028d08",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link5.STL",
+      "source_sha256": "340986c6528c81db3bfc8e41391ecee4484125f8960a3ddac0bc0fe027911096"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.015448665246367455,
+          0.015699999406933784,
+          0.0009399984264746308
+        ],
+        "aabb_min": [
+          -0.01544545404613018,
+          -0.015300000086426735,
+          -0.008059998974204063
+        ],
+        "area": 0.0029413366593313388,
+        "centroid": [
+          -0.00023492031239502468,
+          0.0002065216358900735,
+          -0.0037296785879447686
+        ],
+        "digest": "c3f5813a4f9318e1999ab793176ac68fe3b5fcedfbd7e662382ce98aced0b885",
+        "triangles": 822
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.352225868884937,
+        13.846147889760525,
+        31.751030401505837
+      ],
+      "normals": "smoothed",
+      "sha256": "b7912baec93d256fa351c69f94dca322a8c8c81f6d77cc4ec2eb0f15fa573c50",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/Link6.STL",
+      "source_sha256": "0c3fe2f61169c9b2561dd46a10264f13a19a2bf3c9b30b3e2dcf97baf7c18ee5"
+    },
+    "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10522732138633728,
+          0.09889576584100723,
+          0.24220000207424164
+        ],
+        "aabb_min": [
+          -0.1345062106847763,
+          -0.09889576584100723,
+          -2.168404344971009e-19
+        ],
+        "area": 0.6506187593220014,
+        "centroid": [
+          -0.010850025854950608,
+          -3.750307497661511e-05,
+          0.13405647444374977
+        ],
+        "digest": "ed49c5fa88f8481bf8fdb0ff308878a183e7ae689798cd0dc3d524f1b628717c",
+        "triangles": 96492
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.899747762234639,
+        13.884479413463456,
+        19.757212734773727
+      ],
+      "normals": "smoothed",
+      "sha256": "91490baff9da49bd13a65d813d3dddd44d8fe3244d60babc4d0e018377cc7f40",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-0-80_description/meshes/racer5-0-80/base_link.STL",
+      "source_sha256": "d2d1a2a2f2f7f8aab788fb0c8d3054fd5336b653c00d222d8411ede9fd73796f"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1176299899816513,
+          0.11111512035131454,
+          0.2431885302066803
+        ],
+        "aabb_min": [
+          -0.1019652709364891,
+          -0.11111525446176529,
+          4.053115620905601e-09
+        ],
+        "area": 0.370334467075544,
+        "centroid": [
+          0.028797427925619,
+          -0.0028437800195558137,
+          0.10674279043645285
+        ],
+        "digest": "b308d480a5aed77ce71d972e7473d7ceb55f9b606cb8c408c9fe392b7614683e",
+        "triangles": 44122
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.144743820591828,
+        12.571692357332811,
+        21.442911115663172
+      ],
+      "normals": "smoothed",
+      "sha256": "17578a400686df1289e22eb17ccb0ac7fc1838ae2bb0fd158ab2d318bd490356",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link1.STL",
+      "source_sha256": "7a2a31ef649d6cd52bf3207eab19d915d02e6b797b2a38c28c5062d74e904f7a"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07190456986427307,
+          0.11514318734407425,
+          0.4275948703289032
+        ],
+        "aabb_min": [
+          -0.09910769015550613,
+          -0.11513296514749527,
+          -0.07194189727306366
+        ],
+        "area": 0.5862340204378734,
+        "centroid": [
+          -0.020783603935128955,
+          -0.0023234233981661127,
+          0.19661361365530916
+        ],
+        "digest": "6234d7ed17015c612c819a2fc5931fc8abfc33800b477bdf0725adce4706d6df",
+        "triangles": 45364
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.803449941400633,
+        13.448576893018998,
+        20.485766635319884
+      ],
+      "normals": "smoothed",
+      "sha256": "ebd8e05555f1da1778fbbf522d069b108a03303650621d59832ea11df7a76927",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link2.STL",
+      "source_sha256": "405b59b4ab77b170d5cff4cd120c244dc528b0f5e0299019d7e49cbeb0cd27d4"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10593131184577942,
+          0.06098616495728493,
+          0.10828043520450592
+        ],
+        "aabb_min": [
+          -0.1080024242401123,
+          -0.059986963868141174,
+          -0.10598011314868927
+        ],
+        "area": 0.43910250920658606,
+        "centroid": [
+          -0.007601732738456581,
+          0.001455215222711069,
+          -0.013221258383440406
+        ],
+        "digest": "92cd4590987a980e237208310fd32338f56338914a2a051fa47780ffcc2a5c5e",
+        "triangles": 68036
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.373507017344489,
+        11.724753120526104,
+        19.888496985179344
+      ],
+      "normals": "smoothed",
+      "sha256": "b93617d96132190d4c5171bf31d738eb9af67dee89c4250552470a6015ea2cbf",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link3.STL",
+      "source_sha256": "55da5248fb899a90d73e74dacca00e64d9f8991f67ae31cd9f19d468d6e55e15"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06036456301808357,
+          0.090363048017025,
+          0.30614081025123596
+        ],
+        "aabb_min": [
+          -0.06400000303983688,
+          -0.09038403630256653,
+          -0.07999999821186066
+        ],
+        "area": 0.46692754005097326,
+        "centroid": [
+          0.0002914043585155745,
+          -0.001126134042978806,
+          0.11962445344274339
+        ],
+        "digest": "a30b3d04359589c15154bb28c43a831b5f1d1af1a964fcb36ee01c95a0f0e368",
+        "triangles": 134666
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.890831526759808,
+        14.776927591421972,
+        21.15548599206906
+      ],
+      "normals": "smoothed",
+      "sha256": "031d318cb9f966cab880c08aca9ead605aee0856e107cdf046593923a8b9ff0f",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link4.STL",
+      "source_sha256": "270366eda95f1d0c02f576d278b2bbdbd918dbd9a44b6fe5d830d2188cdd1707"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04399709403514862,
+          0.030406910926103592,
+          0.0794999971985817
+        ],
+        "aabb_min": [
+          -0.04399709403514862,
+          -0.030406910926103592,
+          -0.04399999603629112
+        ],
+        "area": 0.09900989702471512,
+        "centroid": [
+          -2.9842423934112676e-06,
+          -4.429239102845342e-05,
+          0.016358909303796288
+        ],
+        "digest": "67946c01fccd43b849189d9907f5fd48fb1dd979757c9b40a734625ef7d4c58f",
+        "triangles": 42074
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.407291705951476,
+        13.619506473086124,
+        20.083069213079234
+      ],
+      "normals": "smoothed",
+      "sha256": "8bffa5140d3ada7ffc894a75ea605c9f99b1869555afcba9ad6f8b72fba8062c",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link5.STL",
+      "source_sha256": "dce85f7b6e9e8dd9db6b1e3fbc1baebd3a781dcfbc0ac88a7f3c051a28181564"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01720000058412552,
+          0.01720000058412552,
+          0.013500000350177288
+        ],
+        "aabb_min": [
+          -0.01720000058412552,
+          -0.01720000058412552,
+          -0.008699999190866947
+        ],
+        "area": 0.005242041088980529,
+        "centroid": [
+          -0.00012652797740461284,
+          1.2684071739746375e-06,
+          0.003314778537931516
+        ],
+        "digest": "4fca3ceef8a68d218ecbb9910e90fdff6c68846ba66d3aed18edcfdc2e76d7a3",
+        "triangles": 4676
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.364295740717371,
+        12.601470700678401,
+        15.865852077767611
+      ],
+      "normals": "smoothed",
+      "sha256": "95737558c00a34ebb594e476aa5d3b8d68f48efb5e6d50d45798f53365354712",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/Link6.STL",
+      "source_sha256": "7fc9eaeb9457c36269e1e8ef030d0c9d9ee412990979dedcaf6dc1954f5d8446"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.27343443036079407,
+          0.13434140384197235,
+          0.09729408472776413
+        ],
+        "aabb_min": [
+          -0.21800000965595245,
+          -0.05000000074505806,
+          0.014999997802078724
+        ],
+        "area": 0.12147540926280112,
+        "centroid": [
+          -0.00438531052315844,
+          0.00921649750577666,
+          0.05209899304719447
+        ],
+        "digest": "614293d3b3e36ef190c26265712c8b9a0643dbf76b55bd50d5aba6f64b292281",
+        "triangles": 49644
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.8307684352590745,
+        3.7825747104160876,
+        10.963889715991082
+      ],
+      "normals": "smoothed",
+      "sha256": "64fc41d76090bda95fe3db66364bf17c6164f07c06875f779ee35e39deaf69c9",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.stl",
+      "source_sha256": "3511255b405796621f9b609a4e7c7c45bc35519be59270bd2792eaddf5088895"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.11918248981237411,
+          0.11929427832365036,
+          0.24199999868869781
+        ],
+        "aabb_min": [
+          -0.15681016445159912,
+          -0.11929761618375778,
+          0.0
+        ],
+        "area": 0.6672527864938531,
+        "centroid": [
+          -0.013131646181860423,
+          0.0001143727242766463,
+          0.12216790214534269
+        ],
+        "digest": "90a5986eb0e8505bb3e6c07e24b0bf81ac286d330a306692060df3229ae8c273",
+        "triangles": 77102
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.985875830407072,
+        12.929643050320507,
+        18.684359756195445
+      ],
+      "normals": "smoothed",
+      "sha256": "4c2ad9d96999dd7d6de4a967b4f58bd494fcb9d0265eaa6b2bf5cd55a2a32f2f",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/base_link.STL",
+      "source_sha256": "6bdd16d15577e35983fbe4f7de22a35b1e094f5894c2f86405009735ebc53b84"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/bridge.glb": {
+      "geometry": {
+        "aabb_max": [
+          4.3070454597473145,
+          0.3058892786502838,
+          0.5061913728713989
+        ],
+        "aabb_min": [
+          -1.697076439857483,
+          -0.8808296322822571,
+          -2.20048189163208
+        ],
+        "area": 32.88797255369115,
+        "centroid": [
+          1.184024377968325,
+          -0.2533235069397275,
+          -0.5039794505108313
+        ],
+        "digest": "16a87ab2c66922b90d95dc8342fa6c3c2a0c7217c485a1dcdbb20d1e6d750779",
+        "triangles": 28964
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.003421379726318168,
+        10.530321642467907,
+        22.305563997594287
+      ],
+      "normals": "smoothed",
+      "sha256": "61444ba7d15de0a569c3a045576f80c5e7b77047bd53f9b731e7cd633feb4840",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/bridge.stl",
+      "source_sha256": "e3889a04210ed6cb73745e43d7a4c3b52f73c5760da3db4cc8dcc296b94e6810"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/robot_rail_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.20569957792758942,
+          0.37000012397766113,
+          0.4079999029636383
+        ],
+        "aabb_min": [
+          -0.7095003724098206,
+          -0.2800000011920929,
+          -0.22439898550510406
+        ],
+        "area": 3.0709285716747265,
+        "centroid": [
+          -0.1734297825933137,
+          -0.002883611355925818,
+          0.029238888159804084
+        ],
+        "digest": "424368ec6c562adfe4ab5ab9903b9c481179684b0b6ac097ce17740c848751a9",
+        "triangles": 328960
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.060280960032401,
+        5.219386182345303,
+        15.994338047657521
+      ],
+      "normals": "smoothed",
+      "sha256": "053046773a580c0753bc624c0626a47130b142088619c0bc6d71115f45b1bc61",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot-rail_description/meshes/racer5-cobot/robot_rail_base.stl",
+      "source_sha256": "2c6274a5e6a0a88ec41ec711b0a76a9e6ea44b37cdd026deb1b7fbda20d0c639"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1176299899816513,
+          0.11111512035131454,
+          0.2431885302066803
+        ],
+        "aabb_min": [
+          -0.1019652709364891,
+          -0.11111525446176529,
+          4.053115620905601e-09
+        ],
+        "area": 0.370334467075544,
+        "centroid": [
+          0.028797427925619,
+          -0.0028437800195558137,
+          0.10674279043645285
+        ],
+        "digest": "b308d480a5aed77ce71d972e7473d7ceb55f9b606cb8c408c9fe392b7614683e",
+        "triangles": 44122
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.144743820591828,
+        12.571692357332811,
+        21.442911115663172
+      ],
+      "normals": "smoothed",
+      "sha256": "17578a400686df1289e22eb17ccb0ac7fc1838ae2bb0fd158ab2d318bd490356",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link1.STL",
+      "source_sha256": "7a2a31ef649d6cd52bf3207eab19d915d02e6b797b2a38c28c5062d74e904f7a"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07190456986427307,
+          0.11514318734407425,
+          0.4275948703289032
+        ],
+        "aabb_min": [
+          -0.09910769015550613,
+          -0.11513296514749527,
+          -0.07194189727306366
+        ],
+        "area": 0.5862340204378734,
+        "centroid": [
+          -0.020783603935128955,
+          -0.0023234233981661127,
+          0.19661361365530916
+        ],
+        "digest": "6234d7ed17015c612c819a2fc5931fc8abfc33800b477bdf0725adce4706d6df",
+        "triangles": 45364
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.803449941400633,
+        13.448576893018998,
+        20.485766635319884
+      ],
+      "normals": "smoothed",
+      "sha256": "ebd8e05555f1da1778fbbf522d069b108a03303650621d59832ea11df7a76927",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link2.STL",
+      "source_sha256": "405b59b4ab77b170d5cff4cd120c244dc528b0f5e0299019d7e49cbeb0cd27d4"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.10593131184577942,
+          0.06098616495728493,
+          0.10828043520450592
+        ],
+        "aabb_min": [
+          -0.1080024242401123,
+          -0.059986963868141174,
+          -0.10598011314868927
+        ],
+        "area": 0.43910250920658606,
+        "centroid": [
+          -0.007601732738456581,
+          0.001455215222711069,
+          -0.013221258383440406
+        ],
+        "digest": "92cd4590987a980e237208310fd32338f56338914a2a051fa47780ffcc2a5c5e",
+        "triangles": 68036
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.373507017344489,
+        11.724753120526104,
+        19.888496985179344
+      ],
+      "normals": "smoothed",
+      "sha256": "b93617d96132190d4c5171bf31d738eb9af67dee89c4250552470a6015ea2cbf",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link3.STL",
+      "source_sha256": "55da5248fb899a90d73e74dacca00e64d9f8991f67ae31cd9f19d468d6e55e15"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06036456301808357,
+          0.090363048017025,
+          0.30614081025123596
+        ],
+        "aabb_min": [
+          -0.06400000303983688,
+          -0.09038403630256653,
+          -0.07999999821186066
+        ],
+        "area": 0.46692754005097326,
+        "centroid": [
+          0.0002914043585155745,
+          -0.001126134042978806,
+          0.11962445344274339
+        ],
+        "digest": "a30b3d04359589c15154bb28c43a831b5f1d1af1a964fcb36ee01c95a0f0e368",
+        "triangles": 134666
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.890831526759808,
+        14.776927591421972,
+        21.15548599206906
+      ],
+      "normals": "smoothed",
+      "sha256": "031d318cb9f966cab880c08aca9ead605aee0856e107cdf046593923a8b9ff0f",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link4.STL",
+      "source_sha256": "270366eda95f1d0c02f576d278b2bbdbd918dbd9a44b6fe5d830d2188cdd1707"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04399709403514862,
+          0.030406910926103592,
+          0.0794999971985817
+        ],
+        "aabb_min": [
+          -0.04399709403514862,
+          -0.030406910926103592,
+          -0.04399999603629112
+        ],
+        "area": 0.09900989702471512,
+        "centroid": [
+          -2.9842423934112676e-06,
+          -4.429239102845342e-05,
+          0.016358909303796288
+        ],
+        "digest": "67946c01fccd43b849189d9907f5fd48fb1dd979757c9b40a734625ef7d4c58f",
+        "triangles": 42074
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.407291705951476,
+        13.619506473086124,
+        20.083069213079234
+      ],
+      "normals": "smoothed",
+      "sha256": "8bffa5140d3ada7ffc894a75ea605c9f99b1869555afcba9ad6f8b72fba8062c",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link5.STL",
+      "source_sha256": "dce85f7b6e9e8dd9db6b1e3fbc1baebd3a781dcfbc0ac88a7f3c051a28181564"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01720000058412552,
+          0.01720000058412552,
+          0.013500000350177288
+        ],
+        "aabb_min": [
+          -0.01720000058412552,
+          -0.01720000058412552,
+          -0.008699999190866947
+        ],
+        "area": 0.005242041088980529,
+        "centroid": [
+          -0.00012652797740461284,
+          1.2684071739746375e-06,
+          0.003314778537931516
+        ],
+        "digest": "4fca3ceef8a68d218ecbb9910e90fdff6c68846ba66d3aed18edcfdc2e76d7a3",
+        "triangles": 4676
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.364295740717371,
+        12.601470700678401,
+        15.865852077767611
+      ],
+      "normals": "smoothed",
+      "sha256": "95737558c00a34ebb594e476aa5d3b8d68f48efb5e6d50d45798f53365354712",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/Link6.STL",
+      "source_sha256": "7fc9eaeb9457c36269e1e8ef030d0c9d9ee412990979dedcaf6dc1954f5d8446"
+    },
+    "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.11918248981237411,
+          0.11929427832365036,
+          0.24199999868869781
+        ],
+        "aabb_min": [
+          -0.15681016445159912,
+          -0.11929761618375778,
+          0.0
+        ],
+        "area": 0.6672527864938531,
+        "centroid": [
+          -0.013131646181860423,
+          0.0001143727242766463,
+          0.12216790214534269
+        ],
+        "digest": "90a5986eb0e8505bb3e6c07e24b0bf81ac286d330a306692060df3229ae8c273",
+        "triangles": 77102
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.985875830407072,
+        12.929643050320507,
+        18.684359756195445
+      ],
+      "normals": "smoothed",
+      "sha256": "4c2ad9d96999dd7d6de4a967b4f58bd494fcb9d0265eaa6b2bf5cd55a2a32f2f",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer5-cobot_description/meshes/racer5-cobot/base_link.STL",
+      "source_sha256": "6bdd16d15577e35983fbe4f7de22a35b1e094f5894c2f86405009735ebc53b84"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.16905249655246735,
+          0.1690523773431778,
+          0.21000000834465027
+        ],
+        "aabb_min": [
+          -0.291617751121521,
+          -0.1690523773431778,
+          -1.1175871339474952e-10
+        ],
+        "area": 0.6563166147335195,
+        "centroid": [
+          -0.07917247986317412,
+          7.725421271028228e-05,
+          0.08746698109860725
+        ],
+        "digest": "1e8cfb35c86188757e8b3514fae899fca27003cfe82fd6a13a642967a2ecdbdb",
+        "triangles": 6064
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.1438327355612468,
+        12.665717862792816,
+        20.278024912991686
+      ],
+      "normals": "smoothed",
+      "sha256": "2c79f87975c8571d01bc721f1196580896f3caf576b69205c20ffbbdd0749d5e",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/base_link.STL",
+      "source_sha256": "8caead715861c89c61a9bff6c071091530a61870c80fbf4d8d087390a7c51280"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.25490227341651917,
+          0.02500000409781933,
+          0.2526368796825409
+        ],
+        "aabb_min": [
+          -0.20576171576976776,
+          -0.3659999966621399,
+          -0.1856725960969925
+        ],
+        "area": 1.1670082299116658,
+        "centroid": [
+          0.014048342134391668,
+          -0.15981574477621752,
+          0.04339695323685661
+        ],
+        "digest": "b1496e4bab215b66825469d86d04c5ad1986077201d1618de65f3ae7b7ec5d61",
+        "triangles": 15116
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.406261466363481,
+        13.844105947068682,
+        20.31336887403687
+      ],
+      "normals": "smoothed",
+      "sha256": "f2c75e6c6e4dffcebcce7887c00dd1f2f5f799708f05e6141b386fab096715de",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_1.STL",
+      "source_sha256": "52dcacf74aead5622df3403e975600009eb5eaa1dfd7361ecaa6e401403bd11a"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.6524999737739563,
+          0.07984362542629242,
+          0.04100003093481064
+        ],
+        "aabb_min": [
+          -0.07800000160932541,
+          -0.08256400376558304,
+          -0.2069999724626541
+        ],
+        "area": 0.5725576340260512,
+        "centroid": [
+          0.27759155363138655,
+          -7.528981098405155e-05,
+          -0.05776298560814269
+        ],
+        "digest": "a5c3263821b8cc62f57a1b650dafc73797e14948329f0bb88ad96188ad809b86",
+        "triangles": 4918
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.554660473440161,
+        14.829349489203725,
+        16.710589133556873
+      ],
+      "normals": "smoothed",
+      "sha256": "7126f4131ef5fffb82ea1b823de7482492aa3ca73bb6baae40f30bf0df7b86e4",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_2.STL",
+      "source_sha256": "0cbcc6241ecbe0e762ff751cef7adec6d6faf72b28d945ff8b8e7f43fc872b24"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.24500000476837158,
+          0.13704992830753326,
+          0.11245153099298477
+        ],
+        "aabb_min": [
+          -0.11749999970197678,
+          -0.27400001883506775,
+          -0.19960147142410278
+        ],
+        "area": 0.6488162117632486,
+        "centroid": [
+          0.09914264120192413,
+          -0.101687098822786,
+          -0.025802232813953187
+        ],
+        "digest": "d2d7829ba42365aad613600aee58d843db6887365410dfcf417d5eb0ba17f31c",
+        "triangles": 11238
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.590638034718792,
+        14.999228528592873,
+        17.97239527263649
+      ],
+      "normals": "smoothed",
+      "sha256": "1e9802b84db03b61c0b019de09d26e0b0422f8e534bdea645e206ac1f1053b39",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_3.STL",
+      "source_sha256": "8a107af326e116c75eb92be6aa415e95d8f413ed57e0d23563ebf912a4024448"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06199999898672104,
+          0.7365004420280457,
+          0.09775780141353607
+        ],
+        "aabb_min": [
+          -0.06199999898672104,
+          0.10000000149011612,
+          -0.0977577418088913
+        ],
+        "area": 0.5874966324621174,
+        "centroid": [
+          -0.0029751330547551406,
+          0.4460655300427595,
+          -0.0023399097413050007
+        ],
+        "digest": "041fc8b66642ad9aad15ce28c437941408719491cbad1554ada7e96edd317dbb",
+        "triangles": 15250
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.023987656158543,
+        12.49943324090972,
+        17.245562565506837
+      ],
+      "normals": "smoothed",
+      "sha256": "b8cc77e098c7e227303f94c300834859cdcdd64ce1e7116930ddac08c4763066",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_4.STL",
+      "source_sha256": "39d4fb5defabbad92fd55305f2658de853487f682c44fa340be3cf638cb4e9d0"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.06599999964237213,
+          0.048499975353479385,
+          0.0860000029206276
+        ],
+        "aabb_min": [
+          -0.042500000447034836,
+          -0.055000025779008865,
+          -0.0819999948143959
+        ],
+        "area": 0.18547775992358548,
+        "centroid": [
+          0.008614218609580823,
+          -0.0017747023908559743,
+          -0.017048956674115177
+        ],
+        "digest": "58b8e445f5c46df98ad1ddec89f8610caaf73468ad05996b53ebb0b6fd1cdcec",
+        "triangles": 3016
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.9420828159802819,
+        11.450732185062593,
+        17.57212248542754
+      ],
+      "normals": "smoothed",
+      "sha256": "f63aa70ab429904e27ef7974dc0f44c95cdd364e2fa8a4d3440e5f92ba4a329c",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_5.STL",
+      "source_sha256": "7c27c3c0e855472a5ff873ab4df957a679719e865e197fda2bcc6cad34f819f6"
+    },
+    "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.029999999329447746,
+          0.030000027269124985,
+          -4.440892098500626e-16
+        ],
+        "aabb_min": [
+          -0.029500000178813934,
+          -0.029984774067997932,
+          -0.01899999938905239
+        ],
+        "area": 0.009854655002207282,
+        "centroid": [
+          0.0003060476392209915,
+          4.388125842763702e-05,
+          -0.0072843558171331955
+        ],
+        "digest": "70a7f2297e6284e4f15c81256ef8c349f27b63ce81051960b3a546e04406846b",
+        "triangles": 1274
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.435107381556975,
+        15.000735916151354,
+        30.867342376177884
+      ],
+      "normals": "smoothed",
+      "sha256": "d13e1c0ac76ddad6d03da4253f2e9ece55641afbdffa69b4b6572767cfefa241",
+      "smooth_angle": 30.0,
+      "source": "comau_ros2_client/comau_description/racer7-14_description/meshes/racer7-14/link_6.STL",
+      "source_sha256": "b77ef4cc50a4101bc43a0f78ebcdda51e11bc128c7e97469e93bf7b7dfd22f56"
+    }
+  },
+  "schema": 2
+}
