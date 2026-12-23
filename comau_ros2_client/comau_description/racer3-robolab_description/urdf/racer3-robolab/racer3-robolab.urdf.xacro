@@ -349,7 +349,17 @@
 
     <link name="flange"> </link>
 
-    <!-- Gripper: vacuum_gripper:=false leaves the wrist bare. A tool then mounts on link_6, the wrist's own face; flange is 28 mm past it, for this gripper's adapter -->
+    <!-- Tool mounting face: the wrist's own, at link_6's origin; z points out, x to the dowel hole, as on the Racer-3 0.63.
+         flange is 28 mm past it, for the vacuum gripper's adapter -->
+    <link name="tool0"/>
+
+    <joint name="fixed_tool0_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="0 0 ${-pi/2}" />
+      <parent link="link_6"/>
+      <child link="tool0"/>
+    </joint>
+
+    <!-- Gripper: vacuum_gripper:=false leaves the wrist bare; another tool mounts on tool0 -->
     <xacro:if value="${vacuum_gripper}">
 
     <joint name="joint_flange_gripper" type="fixed">                      
