@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!-- The RoboLab vacuum gripper on its own, to mount on a robot's tool0 -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="racer3-robolab_vacuum_gripper">
+
+  <xacro:include filename="$(find racer3-robolab_description)/urdf/racer3-robolab/vacuum_gripper.urdf.xacro" />
+
+  <!-- Laid onto the robot's tool0: on the mounting face, z towards the suction cup -->
+  <link name="vacuum_gripper_mount"/>
+
+  <!-- The gripper starts 28 mm past the wrist, as on the Racer-3 -->
+  <joint name="joint_vacuum_gripper_flange" type="fixed">
+    <origin xyz="0 0 0.028" rpy="0 0 ${pi/2}" />
+    <parent link="vacuum_gripper_mount" />
+    <child link="flange" />
+  </joint>
+
+  <link name="flange"/>
+
+  <xacro:vacuum_gripper parent="flange"/>
+
+</robot>

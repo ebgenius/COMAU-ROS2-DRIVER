@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<!-- The rivet gun on its own, to mount on a robot's tool0 -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="racer5-cobot-rail_rivet_gun">
+
+  <!-- Laid onto the robot's tool0: on the mounting face, z towards the gun -->
+  <link name="rivet_gun_mount"/>
+
+  <joint name="joint_rivet_gun" type="fixed">
+    <origin xyz="0 0 -0.0135" rpy="0 0 0" />
+    <parent link="rivet_gun_mount" />
+    <child link="rivet_gun" />
+  </joint>
+
+  <link name="rivet_gun">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="0.0730000000000003" />
+      <inertia ixx="6.94455842253111E-06" ixy="-3.96352989850563E-10" ixz="-3.15927343591289E-08" iyy="6.89301150818147E-06" iyz="3.03515042445876E-10" izz="9.67078778400452E-06" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.glb" />
+      </geometry>
+      <material name="">
+        <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.stl" />
+      </geometry>
+    </collision>
+  </link>
+
+</robot>
