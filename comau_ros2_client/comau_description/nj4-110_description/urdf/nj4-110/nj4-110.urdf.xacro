@@ -232,7 +232,8 @@
       <child link="ee_link"/>
     </joint>
 
-    <!-- Tool mounting face: the bolt circle on the outer face of link_6's mesh, 33.8 mm past ee_link; z points out -->
+    <!-- Tool mounting face: the bolt circle on the outer face of link_6's mesh, 33.8 mm past ee_link; z points out.
+         Comau's drawing shows the wrist with a ring that this mesh does not have: its face is 53 mm further out -->
     <link name="tool0"/>
 
     <joint name="fixed_tool0_joint" type="fixed">
