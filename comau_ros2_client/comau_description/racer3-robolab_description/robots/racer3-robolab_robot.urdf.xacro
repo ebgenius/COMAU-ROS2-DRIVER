@@ -1,10 +1,13 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="racer3-robolab">
 
+  <!-- false: the bare arm, for another tool -->
+  <xacro:arg name="vacuum_gripper" default="true"/>
+
   <!--load racer3-robolab -->
   <xacro:include filename="$(find racer3-robolab_description)/urdf/racer3-robolab/racer3-robolab.urdf.xacro" />
 
-  <xacro:racer3-robolab_description/>
+  <xacro:racer3-robolab_description vacuum_gripper="$(arg vacuum_gripper)"/>
 
   <!-- Import robot ros2_control description -->
   <xacro:include filename="$(find racer3-robolab_description)/ros2_control/racer3-robolab.ros2_control.xacro" />

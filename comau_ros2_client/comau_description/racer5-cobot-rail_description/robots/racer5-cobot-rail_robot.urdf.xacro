@@ -1,10 +1,13 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="racer5-cobot-rail">
 
+  <!-- false: the bare arm, for another tool -->
+  <xacro:arg name="rivet_gun" default="true"/>
+
   <!--load racer5-cobot-rail -->
   <xacro:include filename="$(find racer5-cobot-rail_description)/urdf/racer5-cobot-rail/racer5-cobot-rail.urdf.xacro" />
 
-  <xacro:racer5-cobot-rail_description/>
+  <xacro:racer5-cobot-rail_description rivet_gun="$(arg rivet_gun)"/>
 
   <!-- Import robot ros2_control description -->
   <xacro:include filename="$(find racer5-cobot-rail_description)/ros2_control/racer5-cobot-rail.ros2_control.xacro" />
