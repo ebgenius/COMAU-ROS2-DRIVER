@@ -224,6 +224,15 @@
       <axis xyz="0 0 0"/>
     </joint>
 
+    <!-- Tool mounting face: the bolt circle on the outer face of link_6's mesh, 13.5 mm past ee_link; z points out, x as ee_link's -->
+    <link name="tool0"/>
+
+    <joint name="fixed_tool0_joint" type="fixed">
+      <origin xyz="0 0 0.0135" rpy="0 0 ${pi}" />
+      <parent link="link_6"/>
+      <child link="tool0"/>
+    </joint>
+
   </xacro:macro>
 
 </robot>
