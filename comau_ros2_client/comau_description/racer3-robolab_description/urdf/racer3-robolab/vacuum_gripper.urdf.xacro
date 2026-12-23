@@ -4,7 +4,7 @@
   <!-- The RoboLab vacuum gripper, with its RealSense camera -->
   <xacro:macro name="vacuum_gripper" params="parent">
 
-    <joint name="joint_flange_gripper" type="fixed">                      
+    <joint name="joint_flange_gripper" type="fixed">
       <origin
         xyz="0 0 0"
         rpy="0 0 0" />
@@ -26,7 +26,7 @@
         </geometry>
       </visual>
       <collision>
-      
+
       <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 -1.5708"/>
         <geometry>
           <mesh filename="file://$(find racer3-robolab_description)/meshes/racer3-robolab/gripper_realsense.STL" scale="0.00101 0.00101 0.00101"/>
@@ -34,7 +34,7 @@
       </collision>
     </link>
 
-    <joint name="joint_gripper" type="fixed">                      
+    <joint name="joint_gripper" type="fixed">
       <origin
         xyz="0 0 0.278"
         rpy="0 0 0" />

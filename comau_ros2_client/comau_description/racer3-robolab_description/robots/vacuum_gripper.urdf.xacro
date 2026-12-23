@@ -11,11 +11,11 @@
   <joint name="joint_vacuum_gripper_flange" type="fixed">
     <origin xyz="0 0 0.028" rpy="0 0 ${pi/2}" />
     <parent link="vacuum_gripper_mount" />
-    <child link="flange" />
+    <child link="vacuum_gripper_flange" />
   </joint>
 
-  <link name="flange"/>
+  <link name="vacuum_gripper_flange"/>
 
-  <xacro:vacuum_gripper parent="flange"/>
+  <xacro:vacuum_gripper parent="vacuum_gripper_flange"/>
 
 </robot>

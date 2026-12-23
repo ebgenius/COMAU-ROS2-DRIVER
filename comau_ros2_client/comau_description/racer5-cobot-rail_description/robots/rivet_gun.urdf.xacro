@@ -21,8 +21,8 @@
       <geometry>
         <mesh filename="package://racer5-cobot-rail_description/meshes/racer5-cobot/RivetGun_3_5.glb" />
       </geometry>
-      <material name="">
-        <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      <material name="comau_dark_grey">
+        <color rgba="0.25098 0.25098 0.25098 1" />
       </material>
     </visual>
     <collision>
